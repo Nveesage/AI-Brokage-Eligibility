@@ -1,0 +1,171 @@
+[
+  {
+    "company_name": "Mercor",
+    "domain": "mercor.com",
+    "category": "AI Talent & Expert Marketplace",
+    "seed_urls": [
+      "https://mercor.com",
+      "https://mercor.com/partners",
+      "https://mercor.com/referrals",
+      "https://mercor.com/terms"
+    ]
+  },
+  {
+    "company_name": "Scale AI",
+    "domain": "scale.com",
+    "category": "AI Data Infrastructure & Labeling",
+    "seed_urls": [
+      "https://scale.com",
+      "https://scale.com/partners",
+      "https://scale.com/suppliers"
+    ]
+  },
+  {
+    "company_name": "Turing",
+    "domain": "turing.com",
+    "category": "LLM Evaluation & AI Talent",
+    "seed_urls": [
+      "https://turing.com",
+      "https://turing.com/partners",
+      "https://turing.com/referrals"
+    ]
+  },
+  {
+    "company_name": "Turing Enterprises (AI Data)",
+    "domain": "turing.com",
+    "category": "Enterprise LLM Training & RLHF",
+    "seed_urls": [
+      "https://www.turing.com/solutions/llm-training",
+      "https://www.turing.com/partners"
+    ]
+  },
+  {
+    "company_name": "Outlier AI",
+    "domain": "outlier.ai",
+    "category": "AI Training & Contributor Network",
+    "seed_urls": [
+      "https://outlier.ai",
+      "https://outlier.ai/terms-of-use"
+    ]
+  },
+  {
+    "company_name": "Appen",
+    "domain": "appen.com",
+    "category": "AI Data Sourcing & Crowd Operations",
+    "seed_urls": [
+      "https://appen.com",
+      "https://appen.com/partners",
+      "https://appen.com/suppliers"
+    ]
+  },
+  {
+    "company_name": "TELUS Digital (AI Data Solutions)",
+    "domain": "telusdigital.com",
+    "category": "AI Data Collection & Annotation",
+    "seed_urls": [
+      "https://www.telusdigital.com/solutions/ai-data-solutions",
+      "https://www.telusdigital.com/about/suppliers"
+    ]
+  },
+  {
+    "company_name": "Invisible Technologies",
+    "domain": "invisible.co",
+    "category": "AI Operations & Data Training",
+    "seed_urls": [
+      "https://invisible.co",
+      "https://invisible.co/partners"
+    ]
+  },
+  {
+    "company_name": "Snorkel AI",
+    "domain": "snorkel.ai",
+    "category": "Programmatic AI Data & Evaluation",
+    "seed_urls": [
+      "https://snorkel.ai",
+      "https://snorkel.ai/partners"
+    ]
+  },
+  {
+    "company_name": "Surge AI",
+    "domain": "surgehq.ai",
+    "category": "RLHF & Frontier AI Data",
+    "seed_urls": [
+      "https://www.surgehq.ai",
+      "https://www.surgehq.ai/careers"
+    ]
+  },
+  {
+    "company_name": "Labelbox",
+    "domain": "labelbox.com",
+    "category": "AI Data Factory & Alignerr Network",
+    "seed_urls": [
+      "https://labelbox.com",
+      "https://labelbox.com/partners",
+      "https://alignerr.com"
+    ]
+  },
+  {
+    "company_name": "Defined.ai",
+    "domain": "defined.ai",
+    "category": "AI Data Marketplace & Speech/Multimodal Data",
+    "seed_urls": [
+      "https://www.defined.ai",
+      "https://www.defined.ai/sell-data",
+      "https://www.defined.ai/partners"
+    ]
+  },
+  {
+    "company_name": "Shaip",
+    "domain": "shaip.com",
+    "category": "Healthcare & Conversational AI Data",
+    "seed_urls": [
+      "https://www.shaip.com",
+      "https://www.shaip.com/partners"
+    ]
+  },
+  {
+    "company_name": "Toloka AI",
+    "domain": "toloka.ai",
+    "category": "AI Data & Evaluation Platform",
+    "seed_urls": [
+      "https://toloka.ai",
+      "https://toloka.ai/partners"
+    ]
+  },
+  {
+    "company_name": "Clickworker",
+    "domain": "clickworker.com",
+    "category": "AI Training Data & Microtasking",
+    "seed_urls": [
+      "https://www.clickworker.com",
+      "https://www.clickworker.com/affiliate-program"
+    ]
+  },
+  {
+    "company_name": "Centific",
+    "domain": "centific.com",
+    "category": "Global AI Data Foundry",
+    "seed_urls": [
+      "https://www.centific.com",
+      "https://www.centific.com/partners"
+    ]
+  },
+  {
+    "company_name": "Welocalize (AI Services)",
+    "domain": "welocalize.com",
+    "category": "Multilingual AI Training & Localization",
+    "seed_urls": [
+      "https://www.welocalize.com",
+      "https://www.welocalize.com/talent-and-partners"
+    ]
+  },
+  {
+    "company_name": "RWS (TrainAI)",
+    "domain": "rws.com",
+    "category": "Enterprise AI Data Services",
+    "seed_urls": [
+      "https://www.rws.com/artificial-intelligence/train-ai-data-services",
+      "https://www.rws.com/partners"
+    ]
+  }
+]
