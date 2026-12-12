@@ -1,0 +1,120 @@
+{
+  "assessed": {
+    "merriam-webster.com": {
+      "company_name": "REFERRAL Definition & Meaning",
+      "domain": "merriam-webster.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The excerpt is a Merriam-Webster dictionary search snippet defining the word 'referral' rather than an AI data, vendor, or referral program.",
+      "broker_angle": "No actionable angle; this appears to be a false-positive search result for a dictionary entry.",
+      "eligibility_notes": "The excerpt does not mention any program eligibility, payouts, or geographic regions.",
+      "source_url": "",
+      "pages_crawled": [],
+      "used_llm": true,
+      "last_checked_at": "2026-12-12T22:46:27Z"
+    },
+    "cambridge.org": {
+      "company_name": "REFERRAL",
+      "domain": "cambridge.org",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The crawled pages are Cambridge Dictionary entries defining the word 'referral' and the main English Dictionary landing page, rather than a company referral, vendor, or AI data contributor programme.",
+      "broker_angle": "No actionable broker, sourcer, recruiter, or data-supply angle is present; this lead appears to be a keyword false positive from a dictionary definition page.",
+      "eligibility_notes": "No referral, vendor, or contributor programme, payout structure, or geographic eligibility rules are stated in the provided excerpts.",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/referral",
+      "pages_crawled": [
+        "https://dictionary.cambridge.org/dictionary/english/referral",
+        "https://dictionary.cambridge.org/dictionary/english/",
+        "https://dictionary.cambridge.org/dictionary/english/database",
+        "https://www.cambridgeenglish.org/research/insights/"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-12T22:46:30Z"
+    },
+    "dictionary.com": {
+      "company_name": "REFERRAL Definition & Meaning",
+      "domain": "dictionary.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The crawled pages from Dictionary.com contain dictionary definitions, etymologies, and example sentences for the words 'referral' and 'refer'. There is no mention of any referral programme, vendor onboarding, or AI data/contributor opportunity.",
+      "broker_angle": "None; this is a keyword false positive resulting from searching for the term 'referral' rather than an actual partner, sourcing, or data-supply programme.",
+      "eligibility_notes": "No programme, payout structure, or geographic eligibility rules are stated in the crawled excerpts.",
+      "source_url": "https://www.dictionary.com/browse/referral",
+      "pages_crawled": [
+        "https://www.dictionary.com/browse/referral",
+        "https://www.dictionary.com/browse/refer",
+        "https://www.dictionary.com/browse/referrals",
+        "https://www.dictionary.com/browse/frame-of-reference"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-12T22:46:33Z"
+    },
+    "vocabulary.com": {
+      "company_name": "Referral",
+      "domain": "vocabulary.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Vocabulary.com (a division of IXL Learning) is an educational vocabulary and test-prep platform. The crawled pages only show the dictionary definition of the word 'referral', paid learner subscriptions, and educational resource lists, with no referral, vendor, or AI data contributor programme.",
+      "broker_angle": "No actionable broker, sourcing, or data-supply angle exists here; this appears to be a false-positive search match on a dictionary definition page.",
+      "eligibility_notes": "No referral, partner, vendor, or data-collection programme is described in the crawled excerpts, and no geographic restrictions or payouts are stated.",
+      "source_url": "https://www.vocabulary.com/dictionary/referral",
+      "pages_crawled": [
+        "https://www.vocabulary.com/dictionary/referral",
+        "https://www.vocabulary.com/learner-subscription/",
+        "https://www.vocabulary.com/learner-resource-center/",
+        "https://www.vocabulary.com/english-language-learning-resources/"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-12T22:46:46Z"
+    },
+    "investopedia.com": {
+      "company_name": "Vendor Explained: Definition, Types, and Examples",
+      "domain": "investopedia.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The excerpt is from an informational Investopedia article defining what a vendor is in a supply chain, rather than an active referral, vendor onboarding, or data-supply programme.",
+      "broker_angle": "No actionable brokerage, sourcing, or data-supply angle is present since this is an educational definition page rather than a hiring or partner portal.",
+      "eligibility_notes": "The excerpt contains no details on eligibility, payouts, or geographic accessibility.",
+      "source_url": "",
+      "pages_crawled": [],
+      "used_llm": true,
+      "last_checked_at": "2026-12-12T22:46:48Z"
+    },
+    "vendor.com": {
+      "company_name": "vendor®",
+      "domain": "vendor.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 10,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "vendor® operates a home-hosted GPU compute network where Vendor installs and owns physical computing nodes in homeowners' properties to sell compute power to enterprise businesses. It is a hardware hosting and smart-home platform rather than an AI data, annotation, talent sourcing, or contributor referral programme.",
+      "broker_angle": "Not aligned with an AI data, recruiting, or contributor brokerage model; the only partnership mentioned is for solar, electrical, smart-home, and building project partners to offer physical compute nodes to their customers.",
+      "eligibility_notes": "Geographic eligibility and payout terms are not specified in the crawled excerpts and are governed by individual hosting agreements. Hosting requires an approved physical property location, suitable electrical supply, ventilation, dedicated internet connection, and Vendor installation/servicing of physical equipment.",
+      "source_url": "https://www.vendor.com/",
+      "pages_crawled": [
+        "https://www.vendor.com/",
+        "https://www.vendor.com/node",
+        "https://www.vendor.com/os",
+        "https://www.vendor.com/access"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-12T22:46:53Z"
+    }
+  }
+}
