@@ -115,6 +115,121 @@
       ],
       "used_llm": true,
       "last_checked_at": "2026-12-12T22:46:53Z"
+    },
+    "vendorcafe.com": {
+      "company_name": "Vendorcafe",
+      "domain": "vendorcafe.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Vendorcafe across 1 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://prod.vendorcafe.com/content2/access/login",
+      "pages_crawled": [
+        "https://prod.vendorcafe.com/content2/access/login"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-13T08:53:05Z"
+    },
+    "thefreedictionary.com": {
+      "company_name": "Vendor",
+      "domain": "thefreedictionary.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "referral_program",
+      "fit_score": 72,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Vendor across 3 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://www.thefreedictionary.com/vendor",
+      "pages_crawled": [
+        "https://www.thefreedictionary.com/vendor",
+        "https://medical-dictionary.thefreedictionary.com/vendor",
+        "https://legal-dictionary.thefreedictionary.com/vendor"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-13T08:53:40Z"
+    },
+    "gettyimages.com": {
+      "company_name": "Contributor Sign in",
+      "domain": "gettyimages.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 15,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The crawled page on esp.gettyimages.com/contribute only displays the word 'Contribute' with no details about a referral, vendor, or AI data contributor programme.",
+      "broker_angle": "Insufficient information in the excerpt to confirm a brokerage, sourcing, or data-supply angle; manual review of Getty Images' contributor terms and programme pages would be needed.",
+      "eligibility_notes": "No eligibility criteria, payout structure, or geographic restrictions or allowances are stated in the excerpt.",
+      "source_url": "https://esp.gettyimages.com/contribute",
+      "pages_crawled": [
+        "https://esp.gettyimages.com/contribute"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-13T08:53:43Z"
+    },
+    "studentaid.gov": {
+      "company_name": "Contributor",
+      "domain": "studentaid.gov",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The crawled page from studentaid.gov only returned 'Federal Student Aid Loading...' and provides no evidence of an AI data, referral, vendor, or contributor programme.",
+      "broker_angle": "No actionable brokerage, sourcing, or data-supply angle is present in the excerpt.",
+      "eligibility_notes": "The excerpt contains no information about eligibility, payouts, or geographic availability.",
+      "source_url": "https://studentaid.gov/help-center/answers/article/contributor",
+      "pages_crawled": [
+        "https://studentaid.gov/help-center/answers/article/contributor"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-13T08:53:47Z"
+    },
+    "thecontributor.org": {
+      "company_name": "The Contributor",
+      "domain": "thecontributor.org",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for The Contributor across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://thecontributor.org/",
+      "pages_crawled": [
+        "https://thecontributor.org/",
+        "https://go.levitate.ai/?s=4148TLB7pI&source=donationSurvey",
+        "https://thecontributor.org/our-paper/",
+        "https://thecontributor.org/tag/news/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-13T08:53:48Z"
+    },
+    "offerup.com": {
+      "company_name": "Buy & Sell Locally",
+      "domain": "offerup.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "OfferUp is a local buy-and-sell marketplace for consumer goods such as electronics, furniture, vehicles, and video games. The crawled pages contain no mention of AI data programmes, contributor recruitment, referral bonuses, or vendor onboarding.",
+      "broker_angle": "No actionable AI data, referral, or vendor/agency brokerage angle is present on the crawled pages.",
+      "eligibility_notes": "No contributor, referral, or vendor programme eligibility or payout details are stated; listings and featured cities shown in the excerpt are in the United States, with no explicit geographic eligibility policy stated.",
+      "source_url": "https://offerup.com/",
+      "pages_crawled": [
+        "https://offerup.com/",
+        "https://offerup.com/c/video-games-and-consoles",
+        "https://offerup.com/c/audio-and-speakers"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-13T08:53:55Z"
     }
   }
 }
