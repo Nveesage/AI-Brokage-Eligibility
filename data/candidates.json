@@ -1,0 +1,361 @@
+{
+  "generated_at": "2026-12-13T11:22:30.396378+00:00",
+  "count": 25,
+  "candidates": [
+    {
+      "name": "Mercor",
+      "domain": "mercor.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [
+        {
+          "url": "https://talent.docs.mercor.com/welcome",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "sample": "<!doctype html>\n<html\n  class=\"dark\"\n  data-banner-state=\"visible\"\n  data-assistant-state=\"closed\"\n  data-page-mode=\"none\"\n  data-current-path=\"/\" lang=\"en\">\n  <head>\n    <!-- AI agents: this page is available as Markdown at /welcome.md. Request it directly or send \"Accept: text/markdown\". The site index is at /llms.txt. -->\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=dev"
+        }
+      ],
+      "snippet": "Seed target Mercor (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Turing",
+      "domain": "turing.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [
+        {
+          "url": "https://www.turing.com/",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html",
+          "sample": "<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"viewport\" content=\"initial-scale=1.0\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"><script type=\"text/javascript\" src=\"/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3\"></script><script src=\"/onwalke-the-hope-Was-his-palthy-"
+        }
+      ],
+      "snippet": "Seed target Turing (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Outlier AI",
+      "domain": "outlier.ai",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [
+        {
+          "url": "https://outlier.ai/",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html",
+          "sample": "<!doctype html>\n<!-- Made in Framer \u00b7 framer.com -->\n<!-- Published Dec 9, 2026, 7:29 PM UTC -->\n<html lang=\"en\" data-redirect-timezone=\"1\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width\">\n\t<meta name=\"generator\" content=\"Framer ee7263c\">\n\t<title>Where experts shape the future of AI | Outlier</title>\n    <link rel=\"canonical\" href=\"https://outlier.ai/\" data-fram"
+        }
+      ],
+      "snippet": "Seed target Outlier AI (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Appen",
+      "domain": "appen.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [
+        {
+          "url": "https://appen.com/",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "sample": "<!DOCTYPE html><!-- Last Published: Wed Dec 02 2026 21:51:24 GMT+0000 (Coordinated Universal Time) -->\n<html data-wf-domain=\"www.appen.com\" data-wf-page=\"65d67e5567a98af942db82da\" data-wf-site=\"656a605609413dfd3feb9d34\" data-wf-intellimize-customer-id=\"117591243\" lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link href=\"https://cdn.prod.website-files.com\" rel=\"preconnect\" crossorigin=\"anony"
+        }
+      ],
+      "snippet": "Seed target Appen (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Telus Digital",
+      "domain": "telusdigital.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Seed target Telus Digital (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Invisible Tech",
+      "domain": "invisible.email",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Seed target Invisible Tech (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Snorkel AI",
+      "domain": "snorkel.ai",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Seed target Snorkel AI (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Surge AI",
+      "domain": "surgehq.ai",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [
+        {
+          "url": "https://surgehq.ai/",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "sample": "<!DOCTYPE html><!-- Last Published: Sat Dec 12 2026 20:21:56 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"surgehq.ai\" data-wf-page=\"68dc970cd6e945ea3fb0f451\" data-wf-site=\"68dc970bd6e945ea3fb0f426\" lang=\"en\"><head><meta charset=\"utf-8\"/><link href=\"https://cdn.prod.website-files.com\" rel=\"preconnect\" crossorigin=\"anonymous\"/><title>Surge AI | Human Intelligence for AGI</title><me"
+        }
+      ],
+      "snippet": "Seed target Surge AI (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Defined.ai",
+      "domain": "defined.ai",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Seed target Defined.ai (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Shaip",
+      "domain": "shaip.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [
+        {
+          "url": "https://www.shaip.com/",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "sample": "<!DOCTYPE html>\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">\n<head><link rel=\"preconnect\" href=\"https://c0a6be58.delivery.rocketcdn.me\"><meta charset=\"UTF-8\"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\\/7\\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf(\"?\")==-1){if(href.indexOf(\"#\")==-1){"
+        }
+      ],
+      "snippet": "Seed target Shaip (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Clickworker",
+      "domain": "clickworker.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Seed target Clickworker (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Centific",
+      "domain": "centific.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Seed target Centific (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Welocalize",
+      "domain": "welocalize.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Seed target Welocalize (endpoint_access=none_listed)."
+    },
+    {
+      "name": "RWS",
+      "domain": "rws.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Seed target RWS (endpoint_access=none_listed)."
+    },
+    {
+      "name": "Scale AI",
+      "domain": "scale.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "enterprise_or_partner_only",
+      "api_probes": [
+        {
+          "url": "https://api.scale.com/v1",
+          "reachable": false,
+          "status_code": null,
+          "gated": true,
+          "note": "Skipped live API call: requires enterprise or partner credentials."
+        }
+      ],
+      "doc_probes": [
+        {
+          "url": "https://scale.com/docs",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "sample": "<!doctype html>\n<html\n  class=\"dark\"\n  data-banner-state=\"visible\"\n  data-assistant-state=\"closed\"\n  data-page-mode=\"none\"\n  data-current-path=\"/\" lang=\"en\">\n  <head>\n    <!-- AI agents: this page is available as Markdown at /docs.md. Request it directly or send \"Accept: text/markdown\". The site index is at /llms.txt. -->\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device"
+        }
+      ],
+      "snippet": "Seed target Scale AI (endpoint_access=enterprise_or_partner_only)."
+    },
+    {
+      "name": "Labelbox",
+      "domain": "labelbox.com",
+      "source": "seed_api_first",
+      "is_known_seed": true,
+      "endpoint_access": "enterprise_or_partner_only",
+      "api_probes": [
+        {
+          "url": "https://api.labelbox.com/graphql",
+          "reachable": false,
+          "status_code": null,
+          "gated": true,
+          "note": "Skipped live API call: requires enterprise or partner credentials."
+        }
+      ],
+      "doc_probes": [
+        {
+          "url": "https://docs.labelbox.com",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "sample": "<!doctype html>\n<html\n  class=\"dark\"\n  data-banner-state=\"visible\"\n  data-assistant-state=\"closed\"\n  data-page-mode=\"none\"\n  data-current-path=\"/\" lang=\"en\">\n  <head>\n    <!-- AI agents: this page is available as Markdown at /index.md. Request it directly or send \"Accept: text/markdown\". The site index is at /llms.txt. -->\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=devic"
+        }
+      ],
+      "snippet": "Seed target Labelbox (endpoint_access=enterprise_or_partner_only)."
+    },
+    {
+      "name": "AITrainingData.ai",
+      "domain": "aitrainingdata.ai",
+      "url": "https://aitrainingdata.ai/",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "AI Training Data AI provides premium training data, data labeling, annotation workforces, RLHF, evaluation datasets, synthetic data, and expert human review for AI teams, operators, and next-generation systems. From scalable annotation to elite expert data from doctors, military officers, analysts, researchers, and domain specialists \u2014 we help teams build higher-quality AI."
+    },
+    {
+      "name": "AI Training Data Company",
+      "domain": "opentrain.ai",
+      "url": "https://www.opentrain.ai/",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "OpenTrain AI is an AI training data company that provides the people. Hire tested AI trainers and data labelers for RLHF, LLM evaluation and annotation."
+    },
+    {
+      "name": "Get Paid to Train AI: 15 Data Annotation and AI Evaluation Jobs",
+      "domain": "hostadvice.com",
+      "url": "https://hostadvice.com/blog/how-to-make-money-online/get-paid-to-train-ai/",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "public_or_docs",
+      "api_probes": [
+        {
+          "url": "https://hostadvice.com/api",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "sample": " <!doctype html><html lang=\"en-US\"><head> <meta name=\"page-type\" content=\"homepage\"> <meta name='robots' content='max-image-preview:large' /><script>(function (w, d, s, l, i) {\nw[l] = w[l] || [];\nw[l].push({\n'gtm.start':\nnew Date().getTime(), event: 'gtm.js'\n});\nvar f = d.getElementsByTagName(s)[0],\nj = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';\nj.async = true;\nj.src =\n'https://ww"
+        }
+      ],
+      "doc_probes": [],
+      "snippet": "Oct 13, 2026 \u00b7 Get paid to train AI on 15 remote platforms. Compare data labeling and AI evaluation jobs by pay, qualifications and test tasks."
+    },
+    {
+      "name": "Get Paid to Train AI \u2014 RLHF Jobs, Outlier, DataAnnotation ...",
+      "domain": "remotestack.in",
+      "url": "https://remotestack.in/ai-training-jobs",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Get paid to train AI. The honest guide. AI training jobs \u2014 also called RLHF jobs, data annotation jobs, or AI feedback work \u2014 pay $10 to $200+/hr depending on your background. Platforms like Outlier.ai, DataAnnotation.tech, Scale AI, and Appen hire thousands of remote workers globally to help train models like ChatGPT, Claude, and Gemini. This guide lists every legitimate platform we know ..."
+    },
+    {
+      "name": "AI Training & RLHF Services",
+      "domain": "invisibletech.ai",
+      "url": "https://invisibletech.ai/ai-training",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "The preferred vendor for leading AI labs Research-grade annotation, training, and evaluation for frontier models. Our platform blends elite global talent with automation to deliver training data at enterprise speed, without compromising research-grade quality."
+    },
+    {
+      "name": "24 Top Data Labeling & Annotation Companies \u00b7 December 2026",
+      "domain": "f6s.com",
+      "url": "https://www.f6s.com/companies/data-labeling-annotation/mo",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Dec 4, 2026 \u00b7 Detailed info and reviews on 24 top Data Labeling & Annotation companies and startups in 2026. Get the latest updates on their products, jobs, funding, investors, founders and more."
+    },
+    {
+      "name": "Data Labeling Companies: 27 Vendors Compared (2026)",
+      "domain": "forage.ai",
+      "url": "https://forage.ai/blog/data-labeling-companies/",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "Aug 6, 2026 \u00b7 Data labeling companies compared: 27 vendors with workforce model, ownership, certifications and review counts printed. Talk to our expert \u2192"
+    },
+    {
+      "name": "Top Data Annotation Companies",
+      "domain": "goodfirms.co",
+      "url": "https://www.goodfirms.co/artificial-intelligence/data-annotation",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "none_listed",
+      "api_probes": [],
+      "doc_probes": [],
+      "snippet": "11 hours ago \u00b7 Tinkogroup is an AI data enablement partner delivering expert annotation, labeling, and validation services that power reliable machine learning models and intelligent systems\u2014 fully GDPR-compliant for secure collaboration."
+    },
+    {
+      "name": "Data Annotation & Labeling at Scale",
+      "domain": "uber.com",
+      "url": "https://www.uber.com/us/en/ai-solutions/annotation/",
+      "source": "search_filtered",
+      "is_known_seed": false,
+      "endpoint_access": "public_or_docs",
+      "api_probes": [
+        {
+          "url": "https://uber.com/api",
+          "reachable": true,
+          "status_code": 403,
+          "content_type": "text/html",
+          "sample": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>openresty</center>\r\n</body>\r\n</html>\r\n"
+        }
+      ],
+      "doc_probes": [],
+      "snippet": "Learn how Uber AI Solutions delivers data annotation and labeling services with real-world data collection to build production-ready models."
+    }
+  ]
+}

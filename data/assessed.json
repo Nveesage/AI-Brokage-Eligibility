@@ -1,0 +1,26 @@
+{
+  "opportunities": [
+    {
+      "name": "AI Training Data Company",
+      "domain": "opentrain.ai",
+      "url": "https://opentrain.ai",
+      "fit_score": 85,
+      "opportunity_type": "ai_data_supply",
+      "region_signal": "unclear",
+      "nigeria_eligible": true,
+      "summary": "OpenTrain AI is a legitimate AI training data talent marketplace connecting AI labs and data labeling companies with vetted annotators for RLHF, evaluation, and red teaming. No explicit geographic restrictions against Nigeria are listed in the available data, making it a strong candidate for vendor supply or talent sourcing.",
+      "next_step": "Review OpenTrain AI's terms of service and vendor/agency onboarding page at https://www.opentrain.ai/ to confirm Nigeria-based entity payout and compliance eligibility."
+    },
+    {
+      "name": "AI Training & RLHF Services",
+      "domain": "invisibletech.ai",
+      "url": "https://invisibletech.ai",
+      "fit_score": 88,
+      "opportunity_type": "ai_data_supply",
+      "region_signal": "global_or_nigeria_ok",
+      "nigeria_eligible": true,
+      "summary": "Invisible Technologies (invisibletech.ai) is a legitimate enterprise AI training data, RLHF, and model evaluation vendor that utilizes global talent and offers data partnerships and expert opportunities. Its focus on global talent and multilingual LLM training indicates international eligibility suitable for a Nigeria-based operator or contributor pipeline.",
+      "next_step": "Review the 'Expert opportunities' and 'Data partnerships' pages on invisibletech.ai to assess vendor onboarding or contributor referral requirements for Nigeria."
+    }
+  ]
+}

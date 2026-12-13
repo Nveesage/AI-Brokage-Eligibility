@@ -1,0 +1,96 @@
+{
+  "crawled": [
+    {
+      "name": "AITrainingData.ai",
+      "domain": "aitrainingdata.ai",
+      "source": "search_filtered",
+      "endpoint_access": "none_listed",
+      "crawled_at": "2026-12-13T11:22:30.795967+00:00",
+      "api_probes": [],
+      "mop_up_pages": [
+        {
+          "url": "https://aitrainingdata.ai/",
+          "text": "AITrainingData.ai | AI Training Data & Data Set Engineering Skip to content Skip to main content TRAINING DATA \u00b7 LABELING \u00b7 RLHF \u00b7 EVALUATION \u00b7 EXPERT DATA \u00b7 DECISION INTELLIGENCE \u00b7 REALITY LAYER \u00b7 MOTION \u00b7 SPEECH + AUDIO \u00b7 TEXT + NLP \u00b7 ANNOTATED IMAGES \u00b7 MULTIMODAL \u00b7 CUSTOM DATA ENGINEERING \u00b7 DATA OPERATIONS \u00b7 TRAINING DATA \u00b7 LABELING \u00b7 RLHF \u00b7 EVALUATION \u00b7 EXPERT DATA \u00b7 DECISION INTELLIGENCE \u00b7 REALITY LAYER \u00b7 MOTION \u00b7 SPEECH + AUDIO \u00b7 TEXT + NLP \u00b7 ANNOTATED IMAGES \u00b7 MULTIMODAL \u00b7 CUSTOM DATA ENGINEERING \u00b7 DATA OPERATIONS \u00b7 AI Training Data AI Better Data \u00b7 Better Models Solutions What We Do Better data, end to end. From dataset design to managed annotation workforces, QA, and expert evaluation. View all AI data solutions \u2192 AI Training Data Services Data Labeling & Annotation Managed Annotation Workforces Synthetic Data Generation Human-in-the-Loop QA Dataset Design Sprint Data Readiness Audit Data Operations & Governance Premium Training Data Model-ready from day one Dataset Types Dataset Types Built for real-world AI. Text, images, speech, motion, decisions, workflows, and reality-layer data. View all dataset types \u2192 Decision Intelligence Datasets Reality Layer Datasets Custom Data Engineering Motion & Robotics Datasets Speech + Audio Datasets Text + NLP Datasets Annotated Images + Vision Multimodal Datasets Synthetic Datasets Evaluation Datasets Every Major Modality Text, vision, speech, motion Expert Data Expert Data Judgment from real experts. Datasets created and reviewe"
+        }
+      ],
+      "search_snippet": "AI Training Data AI provides premium training data, data labeling, annotation workforces, RLHF, evaluation datasets, synthetic data, and expert human review for AI teams, operators, and next-generation systems. From scalable annotation to elite expert data from doctors, military officers, analysts, researchers, and domain specialists \u2014 we help teams build higher-quality AI."
+    },
+    {
+      "name": "AI Training Data Company",
+      "domain": "opentrain.ai",
+      "source": "search_filtered",
+      "endpoint_access": "none_listed",
+      "crawled_at": "2026-12-13T11:22:30.795967+00:00",
+      "api_probes": [],
+      "mop_up_pages": [
+        {
+          "url": "https://www.opentrain.ai/",
+          "text": "AI Training Data Company | OpenTrain AI Skip to content For AI Companies Open menu Log In Create Account View this page in ? View Keep English 917,000+ People in Our Network The #1 Talent Network for AI Training & Data Labeling Hire tested domain experts matched to your project, and put them to work in the tools you already use. Built for AI labs, AI companies, and data companies. Self-serve or fully managed. For AI Labs & Companies Post a Job Get a Managed Service Quote Self-service 10%, managed service 20%, of what you pay talent. 3.9 \u00b7 137 reviews For Freelance AI Trainers Become a Freelancer Create Account Browse data annotation jobs For AI Labs & Companies Source vetted domain experts for RLHF, red teaming, evaluation, and data labeling. Self-service or fully managed. For Freelance AI Trainers Find AI training and data labeling jobs from 20+ platforms. One profile, one place to build your AI training career. For Data Labeling Companies Recruit vetted experts from our network for your client projects, and find new projects posted by AI companies. Hire Experts Agentic Code Evaluation Sr. Engineers Python RLHF & Preference Ranking ML PhDs Alignment Red Teaming & Safety Security Researchers Adversarial Math & Formal Reasoning PhD Mathematicians Proofs Clinical & Biomedical MDs & PhDs Radiology Legal & Regulatory JDs Corporate Law Quantitative Finance CFAs Risk Modeling Medical Imaging Radiologists DICOM Multilingual NLP Fluent Speakers Many Languages Satellite & Geospatial G"
+        }
+      ],
+      "search_snippet": "OpenTrain AI is an AI training data company that provides the people. Hire tested AI trainers and data labelers for RLHF, LLM evaluation and annotation."
+    },
+    {
+      "name": "Get Paid to Train AI: 15 Data Annotation and AI Evaluation Jobs",
+      "domain": "hostadvice.com",
+      "source": "search_filtered",
+      "endpoint_access": "public_or_docs",
+      "crawled_at": "2026-12-13T11:22:30.795967+00:00",
+      "api_probes": [
+        {
+          "url": "https://hostadvice.com/api",
+          "reachable": true,
+          "status_code": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "sample": " <!doctype html><html lang=\"en-US\"><head> <meta name=\"page-type\" content=\"homepage\"> <meta name='robots' content='max-image-preview:large' /><script>(function (w, d, s, l, i) {\nw[l] = w[l] || [];\nw[l].push({\n'gtm.start':\nnew Date().getTime(), event: 'gtm.js'\n});\nvar f = d.getElementsByTagName(s)[0],\nj = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';\nj.async = true;\nj.src =\n'https://ww"
+        }
+      ],
+      "mop_up_pages": [],
+      "search_snippet": "Oct 13, 2026 \u00b7 Get paid to train AI on 15 remote platforms. Compare data labeling and AI evaluation jobs by pay, qualifications and test tasks."
+    },
+    {
+      "name": "Get Paid to Train AI \u2014 RLHF Jobs, Outlier, DataAnnotation ...",
+      "domain": "remotestack.in",
+      "source": "search_filtered",
+      "endpoint_access": "none_listed",
+      "crawled_at": "2026-12-13T11:22:30.795967+00:00",
+      "api_probes": [],
+      "mop_up_pages": [
+        {
+          "url": "https://remotestack.in/ai-training-jobs",
+          "text": "Get Paid to Train AI \u2014 RLHF Jobs, Outlier, DataAnnotation & More | RemoteStack Remote Stack Browse Jobs Resume Check AI Training Jobs \u2726 AutoApply Sign in Get AutoApply Browse Jobs Resume Check AI Training Jobs \u2726 AutoApply Get AutoApply Sign in RLHF & AI Training Jobs \u00b7 Updated September 2026 Get paid to train AI. The honest guide. AI training jobs \u2014 also called RLHF jobs, data annotation jobs, or AI feedback work \u2014 pay $10 to $200+/hr depending on your background. Platforms like Outlier.ai, DataAnnotation.tech, Scale AI, and Appen hire thousands of remote workers globally to help train models like ChatGPT, Claude, and Gemini. This guide lists every legitimate platform we know of with honest pay ranges, real country restrictions, and no inflated numbers. Updated September 2026. 14+ Platforms reviewed $10-200/hr Typical pay range 130+ Countries supported (Appen) New platforms open signups regularly. We will email you when something worth applying to launches. One email at a time, no spam. Notify me What are AI training jobs? AI training jobs involve providing human feedback that helps AI models improve. The formal term is RLHF \u2014 Reinforcement Learning from Human Feedback. When you chat with an AI, the quality of its responses traces back to thousands of people who rated, compared, corrected, and wrote examples for it to learn from. Tasks range from comparing two AI responses and picking the better one, to writing complex prompts that expose model weaknesses, to producing high-q"
+        }
+      ],
+      "search_snippet": "Get paid to train AI. The honest guide. AI training jobs \u2014 also called RLHF jobs, data annotation jobs, or AI feedback work \u2014 pay $10 to $200+/hr depending on your background. Platforms like Outlier.ai, DataAnnotation.tech, Scale AI, and Appen hire thousands of remote workers globally to help train models like ChatGPT, Claude, and Gemini. This guide lists every legitimate platform we know ..."
+    },
+    {
+      "name": "AI Training & RLHF Services",
+      "domain": "invisibletech.ai",
+      "source": "search_filtered",
+      "endpoint_access": "none_listed",
+      "crawled_at": "2026-12-13T11:22:30.795967+00:00",
+      "api_probes": [],
+      "mop_up_pages": [
+        {
+          "url": "https://invisibletech.ai/ai-training",
+          "text": "AI Training & RLHF Services | Invisible Technologies Introducing the Benchmark Integrity Project Learn More Data lab Industries Solutions Resources Expert Opportunities Book a demo Data lab Industries Solutions Resources Expert opportunities Book a demo Data lab Offerings Data Experts Tooling Data partnerships Industries Asset management Banking Consumer Energy Healthcare Insurance Life sciences Private equity Public sector Sports Solutions Back office automation Computer vision Contact center Demand forecasting Custom solutions Resources Blog Case studies Reports & whitepapers Newsroom Company Careers Expert opportunities Book a demo Offerings Data Experts Tooling Data partnerships Banking Consumer Healthcare Insurance Life sciences Private equity Public sector Sports Back office automation Computer vision Contact center Demand forecasting Custom solutions Blog Case studies Reports & Guides Newsroom Company Careers Research Introducing Language Atlas: Why multilingual LLM training breaks, and how to fix it Research Introducing the Benchmark Integrity Project Where the world's top AI models are trained Request a customized demo Invisible has trained foundation models for >80% of the world\u2019s leading AI providers \u2014 giving model builders confidence they\u2019re working with the most credible partner in the ecosystem. The preferred vendor for leading AI labs Research-grade annotation, training, and evaluation for frontier models. Our platform blends elite global talent with automation"
+        },
+        {
+          "url": "https://invisibletech.ai/partners",
+          "text": "Careers in AI & Operations | Join Invisible Technologies Introducing the Benchmark Integrity Project Learn More Data lab Industries Solutions Resources Expert Opportunities Book a demo Data lab Industries Solutions Resources Expert opportunities Book a demo Data lab Offerings Data Experts Tooling Data partnerships Industries Asset management Banking Consumer Energy Healthcare Insurance Life sciences Private equity Public sector Sports Solutions Back office automation Computer vision Contact center Demand forecasting Custom solutions Resources Blog Case studies Reports & whitepapers Newsroom Company Careers Expert opportunities Book a demo Offerings Data Experts Tooling Data partnerships Banking Consumer Healthcare Insurance Life sciences Private equity Public sector Sports Back office automation Computer vision Contact center Demand forecasting Custom solutions Blog Case studies Reports & Guides Newsroom Company Careers Research Introducing Language Atlas: Why multilingual LLM training breaks, and how to fix it Research Introducing the Benchmark Integrity Project Unravel complexity See open roles Join a team of thinkers and doers pushing the boundaries to reshape what's possible. We're replacing effort with intelligence at every layer of execution Most companies talk about AI the way they talked about the internet in 1995 \u2014 loudly, vaguely, and late. We don\u2019t talk. We build. Invisible AI exists to make operations behave like systems. Recursive. Reliable. Quietly compounding. "
+        }
+      ],
+      "search_snippet": "The preferred vendor for leading AI labs Research-grade annotation, training, and evaluation for frontier models. Our platform blends elite global talent with automation to deliver training data at enterprise speed, without compromising research-grade quality."
+    },
+    {
+      "name": "24 Top Data Labeling & Annotation Companies \u00b7 December 2026",
+      "domain": "f6s.com",
+      "source": "search_filtered",
+      "endpoint_access": "none_listed",
+      "crawled_at": "2026-12-13T11:22:30.795967+00:00",
+      "api_probes": [],
+      "mop_up_pages": [],
+      "search_snippet": "Dec 4, 2026 \u00b7 Detailed info and reviews on 24 top Data Labeling & Annotation companies and startups in 2026. Get the latest updates on their products, jobs, funding, investors, founders and more."
+    }
+  ]
+}
