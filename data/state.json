@@ -230,6 +230,118 @@
       ],
       "used_llm": true,
       "last_checked_at": "2026-12-13T08:53:55Z"
+    },
+    "ebay.com": {
+      "company_name": "Selling on eBay",
+      "domain": "ebay.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 5,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The provided search snippet only describes eBay as an e-commerce platform for selling new or used items, with no mention of AI data, contributor, vendor, or referral programmes.",
+      "broker_angle": "No actionable AI data sourcing, recruitment, or referral brokerage angle is present in the excerpt.",
+      "eligibility_notes": "The excerpt provides no details regarding geographic eligibility, payouts, vendor onboarding, or programme rules.",
+      "source_url": "",
+      "pages_crawled": [],
+      "used_llm": true,
+      "last_checked_at": "2026-12-15T00:27:43Z"
+    },
+    "selloffvacations.com": {
+      "company_name": "Vacation Packages and Travel Deals",
+      "domain": "selloffvacations.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "SellOffVacations.com is a consumer travel agency offering vacation packages, flights, and cruises departing primarily from Canadian gateways, along with a customer price-match promotion called 'Best Price Bonus.' No referral, vendor/agency, contributor, or AI data programme is present in the crawled excerpts.",
+      "broker_angle": "No viable angle for a Nigerian AI data broker, sourcer, or recruiter; the 'Best Price Bonus' appears to be a false-positive match on consumer travel savings rather than a referral or partner commission programme.",
+      "eligibility_notes": "No contributor, vendor, or referral programme eligibility is stated. The 'Best Price Bonus' only provides $25 or $50 instant booking savings when price-matching competitors registered in Canada, and listed departure gateways are in Canada (plus Buffalo, US).",
+      "source_url": "https://www.selloffvacations.com/en/vacation-packages/best-price-bonus",
+      "pages_crawled": [
+        "https://www.selloffvacations.com/en/",
+        "https://www.selloffvacations.com/en/vacation-packages/best-price-bonus",
+        "https://www.selloffvacations.com/en/last-minute-vacations",
+        "https://www.selloffvacations.com/en/all-inclusive-vacations"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-15T00:27:48Z"
+    },
+    "etsy.com": {
+      "company_name": "How to sell on Etsy United States",
+      "domain": "etsy.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 0,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The excerpt is a general search snippet about opening an Etsy shop to sell handmade or vintage products, with no mention of an AI data, referral, or vendor programme.",
+      "broker_angle": "No relevant AI data sourcing, recruitment, or referral brokerage opportunity is indicated in this e-commerce seller snippet.",
+      "eligibility_notes": "The excerpt does not state regional eligibility requirements, payouts, or any contributor/partner programme details.",
+      "source_url": "",
+      "pages_crawled": [],
+      "used_llm": true,
+      "last_checked_at": "2026-12-15T00:27:51Z"
+    },
+    "mercor.com": {
+      "company_name": "Mercor",
+      "domain": "mercor.com",
+      "category": "AI Talent & Expert Marketplace",
+      "queue_type": "seed",
+      "opportunity_type": "referral_program",
+      "fit_score": 85,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Mercor operates an explicit expert referral program paying $250–$15,000 per hired referral (20% of the referral's earnings up to an Earnings Cap) across fields like engineering, law, accounting, medicine, HR, and research. The platform also advertises an enterprise 'Sell data' / data monetization offering for business workflow data.",
+      "broker_angle": "A Nigerian sourcer or recruiter can sign up to share referral links, upload a candidate network, or recommend domain experts (e.g., software engineers, accountants, lawyers, medical professionals, researchers) directly for open AI evaluation and expert roles, earning 20% of placed candidates' payouts. Business owners with qualifying workflow datasets could also explore the data monetization stream.",
+      "eligibility_notes": "Referrals do not expire and payouts are issued on the normal Mercor payment schedule after the referred expert is paid, up to a per-referral Earnings Cap ($250–$15,000 depending on role type and seniority). Geographic eligibility, supported payout corridors for Nigeria, and role-specific location requirements are not specified in the crawled excerpts (and the Terms of Service excerpt is truncated), so account registration and role terms should be checked directly.",
+      "source_url": "https://www.mercor.com/referrals/",
+      "pages_crawled": [
+        "https://www.mercor.com/",
+        "https://www.mercor.com/referrals/",
+        "https://www.mercor.com/terms-of-service/"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-15T00:27:57Z"
+    },
+    "scale.com": {
+      "company_name": "Scale AI",
+      "domain": "scale.com",
+      "category": "AI Data Infrastructure & Labeling",
+      "queue_type": "seed",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 30,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "The crawled pages market Scale AI's enterprise and government B2B products (such as Scale Data Engine and Scale Donovan) rather than an active referral, vendor, or contributor onboarding programme. While the site notes that Scale sources domain-expert contributors and includes footer links for 'Partnerships' and 'Data Partnerships', no programme details are provided in the excerpt.",
+      "broker_angle": "There is no actionable referral or vendor programme detailed on these pages; a Nigerian broker or data supplier would need to investigate the uncrawled 'Data Partnerships' or 'Partnerships' pages or use 'Contact Us' to inquire about supplying domain experts or training data.",
+      "eligibility_notes": "Geographic eligibility, payouts, and application rules are not stated in the excerpt. The homepage only notes that Scale sources contributors with precision (stating 25% have advanced degrees) for tasks such as RLHF, red teaming, evaluation, and text, image, video, and 3D annotation.",
+      "source_url": "https://scale.com",
+      "pages_crawled": [
+        "https://scale.com",
+        "https://scale.com/data-engine"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-15T00:28:04Z"
+    },
+    "turing.com": {
+      "company_name": "Turing",
+      "domain": "turing.com",
+      "category": "LLM Evaluation & AI Talent",
+      "queue_type": "seed",
+      "opportunity_type": "contributor_or_data_sale",
+      "fit_score": 55,
+      "geographic_status": "global_or_open",
+      "summary": "Turing invites experts to join its remote global expert network supporting Frontier AI across software engineering, enterprise knowledge work, STEM, benchmarks, training sets, and RL environments. The crawled pages do not mention an explicit referral or vendor/agency onboarding program.",
+      "broker_angle": "A Nigerian sourcer or recruiter can explore funneling qualified software engineering and STEM talent into Turing's remote roles or use the Contact Us page to ask whether Turing offers external recruiting partnerships or referral incentives.",
+      "eligibility_notes": "The pages describe a 'global expert network' and remote work opportunities without listing country-specific exclusions or explicitly mentioning Nigeria. Compensation, screening criteria, and any referral or vendor terms are not stated in the excerpts.",
+      "source_url": "https://www.turing.com/",
+      "pages_crawled": [
+        "https://www.turing.com/",
+        "https://work.turing.com/jobs",
+        "https://go.turing.com/contact-us?select_one=Request%20dataset%20samples&view_sample__data=Homepage"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-15T00:28:10Z"
     }
   }
 }

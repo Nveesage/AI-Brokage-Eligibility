@@ -1,61 +1,22 @@
 [
   {
-    "company_name": "Vendorcafe",
-    "domain": "vendorcafe.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Vendorcafe across 1 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://prod.vendorcafe.com/content2/access/login",
-    "pages_crawled": [
-      "https://prod.vendorcafe.com/content2/access/login"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-13T08:53:05Z"
-  },
-  {
-    "company_name": "Vendor",
-    "domain": "thefreedictionary.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
+    "company_name": "Mercor",
+    "domain": "mercor.com",
+    "category": "AI Talent & Expert Marketplace",
+    "queue_type": "seed",
     "opportunity_type": "referral_program",
-    "fit_score": 72,
+    "fit_score": 85,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Vendor across 3 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.thefreedictionary.com/vendor",
+    "summary": "Mercor operates an explicit expert referral program paying $250–$15,000 per hired referral (20% of the referral's earnings up to an Earnings Cap) across fields like engineering, law, accounting, medicine, HR, and research. The platform also advertises an enterprise 'Sell data' / data monetization offering for business workflow data.",
+    "broker_angle": "A Nigerian sourcer or recruiter can sign up to share referral links, upload a candidate network, or recommend domain experts (e.g., software engineers, accountants, lawyers, medical professionals, researchers) directly for open AI evaluation and expert roles, earning 20% of placed candidates' payouts. Business owners with qualifying workflow datasets could also explore the data monetization stream.",
+    "eligibility_notes": "Referrals do not expire and payouts are issued on the normal Mercor payment schedule after the referred expert is paid, up to a per-referral Earnings Cap ($250–$15,000 depending on role type and seniority). Geographic eligibility, supported payout corridors for Nigeria, and role-specific location requirements are not specified in the crawled excerpts (and the Terms of Service excerpt is truncated), so account registration and role terms should be checked directly.",
+    "source_url": "https://www.mercor.com/referrals/",
     "pages_crawled": [
-      "https://www.thefreedictionary.com/vendor",
-      "https://medical-dictionary.thefreedictionary.com/vendor",
-      "https://legal-dictionary.thefreedictionary.com/vendor"
+      "https://www.mercor.com/",
+      "https://www.mercor.com/referrals/",
+      "https://www.mercor.com/terms-of-service/"
     ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-13T08:53:40Z"
-  },
-  {
-    "company_name": "The Contributor",
-    "domain": "thecontributor.org",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for The Contributor across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://thecontributor.org/",
-    "pages_crawled": [
-      "https://thecontributor.org/",
-      "https://go.levitate.ai/?s=4148TLB7pI&source=donationSurvey",
-      "https://thecontributor.org/our-paper/",
-      "https://thecontributor.org/tag/news/"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-13T08:53:48Z"
+    "used_llm": true,
+    "last_checked_at": "2026-12-15T00:27:57Z"
   }
 ]
