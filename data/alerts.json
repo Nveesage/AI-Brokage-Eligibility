@@ -1,22 +1,102 @@
 [
   {
-    "company_name": "Mercor",
-    "domain": "mercor.com",
-    "category": "AI Talent & Expert Marketplace",
-    "queue_type": "seed",
+    "company_name": "Handshake AI Fellowship Referral Program Terms of Service",
+    "domain": "joinhandshake.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
     "opportunity_type": "referral_program",
-    "fit_score": 85,
+    "fit_score": 72,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Mercor operates an explicit expert referral program paying $250–$15,000 per hired referral (20% of the referral's earnings up to an Earnings Cap) across fields like engineering, law, accounting, medicine, HR, and research. The platform also advertises an enterprise 'Sell data' / data monetization offering for business workflow data.",
-    "broker_angle": "A Nigerian sourcer or recruiter can sign up to share referral links, upload a candidate network, or recommend domain experts (e.g., software engineers, accountants, lawyers, medical professionals, researchers) directly for open AI evaluation and expert roles, earning 20% of placed candidates' payouts. Business owners with qualifying workflow datasets could also explore the data monetization stream.",
-    "eligibility_notes": "Referrals do not expire and payouts are issued on the normal Mercor payment schedule after the referred expert is paid, up to a per-referral Earnings Cap ($250–$15,000 depending on role type and seniority). Geographic eligibility, supported payout corridors for Nigeria, and role-specific location requirements are not specified in the crawled excerpts (and the Terms of Service excerpt is truncated), so account registration and role terms should be checked directly.",
-    "source_url": "https://www.mercor.com/referrals/",
+    "summary": "Keyword fallback assessment for Handshake AI Fellowship Referral Program Terms of Service across 0 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "",
+    "pages_crawled": [],
+    "used_llm": false,
+    "last_checked_at": "2026-12-16T16:41:32Z"
+  },
+  {
+    "company_name": "ALLSTARSIT Referral Program",
+    "domain": "allstarsit.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "referral_program",
+    "fit_score": 72,
+    "geographic_status": "mentions_nigeria_or_africa",
+    "summary": "Keyword fallback assessment for ALLSTARSIT Referral Program across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: mentions_nigeria_or_africa.",
+    "source_url": "https://www.allstarsit.com/careers/referral-program",
     "pages_crawled": [
-      "https://www.mercor.com/",
-      "https://www.mercor.com/referrals/",
-      "https://www.mercor.com/terms-of-service/"
+      "https://www.allstarsit.com/careers/referral-program",
+      "https://www.allstarsit.com/expertise",
+      "https://www.allstarsit.com/industries",
+      "https://www.allstarsit.com/services/ai-data-operations"
     ],
-    "used_llm": true,
-    "last_checked_at": "2026-12-15T00:27:57Z"
+    "used_llm": false,
+    "last_checked_at": "2026-12-16T16:41:33Z"
+  },
+  {
+    "company_name": "Theinterviewguys",
+    "domain": "theinterviewguys.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "referral_program",
+    "fit_score": 72,
+    "geographic_status": "global_or_open",
+    "summary": "Keyword fallback assessment for Theinterviewguys across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: global_or_open.",
+    "source_url": "https://blog.theinterviewguys.com/best-ai-data-labeling-and-annotation-jobs/",
+    "pages_crawled": [
+      "https://blog.theinterviewguys.com/best-ai-data-labeling-and-annotation-jobs/",
+      "https://blog.theinterviewguys.com/universities-and-colleges-that-reference-the-interview-guys/",
+      "https://blog.theinterviewguys.com/essential-ai-skills/",
+      "https://blog.theinterviewguys.com/about/"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-16T16:41:34Z"
+  },
+  {
+    "company_name": "AI Training Data Company",
+    "domain": "opentrain.ai",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "global_or_open",
+    "summary": "Keyword fallback assessment for AI Training Data Company across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: global_or_open.",
+    "source_url": "https://www.opentrain.ai/",
+    "pages_crawled": [
+      "https://www.opentrain.ai/",
+      "https://www.opentrain.ai/jobs/data-annotation/",
+      "https://www.opentrain.ai/app/post-a-job",
+      "https://www.opentrain.ai/app?key=signup&q=labeler"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-16T16:41:35Z"
+  },
+  {
+    "company_name": "Channel Program Intelligence: How IT Vendor Partner ...",
+    "domain": "crn.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for Channel Program Intelligence: How IT Vendor Partner ... across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "https://www.crn.com/news/channel-news/2026/channel-program-intelligence-how-it-vendor-partner-programs-are-supporting-ai-solutions",
+    "pages_crawled": [
+      "https://www.crn.com/news/channel-news/2026/channel-program-intelligence-how-it-vendor-partner-programs-are-supporting-ai-solutions",
+      "https://www.crn.com/partner-program-guide/ppg2026",
+      "https://www.crn.com/partner-program-guide/ppg2026-details?c=3",
+      "https://www.crn.com/news/channel-news/2026/power-to-the-channel-the-crn-2026-partner-program-guide"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-16T16:42:10Z"
   }
 ]

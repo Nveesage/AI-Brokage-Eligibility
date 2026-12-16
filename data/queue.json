@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "company_name": "Core AI Clauses for Vendor Agreements- Contract Architecture",
+    "domain": "natlawreview.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://natlawreview.com/article/contract-architecture-core-ai-clauses-vendor-agreements"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
+    "snippet": "Jun 23, 2026 · The contract should restrict the vendor’s use of customer data, prompts, inputs, and outputs for training or improving models unless the customer has expressly permitted such use. The default ...",
+    "discovered_at": "2026-12-16T16:40:38Z"
+  },
+  {
+    "company_name": "Partner Program",
+    "domain": "databricks.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://www.databricks.com/partners/partner-program"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
+    "snippet": "Partner with Databricks to deliver transformative data and AI solutions with training, technical support, and co-selling opportunities.",
+    "discovered_at": "2026-12-16T16:40:38Z"
+  },
+  {
+    "company_name": "Nejm",
+    "domain": "nejm.org",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://ai.nejm.org/doi/full/10.1056/AIp2500985"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
+    "snippet": "Apr 23, 2026 · The framework identifies essential information across five core domains that HDOs should request — and vendors should disclose — to effectively evaluate vendor-developed AI systems: (1) system capabilities and intended use, (2) system performance and compliance, (3) data stewardship, (4) integration requirements, and (5) life cycle management.",
+    "discovered_at": "2026-12-16T16:40:38Z"
+  },
+  {
+    "company_name": "Twine",
+    "domain": "twine.net",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://www.twine.net/blog/leading-global-providers-of-ai-training-data-you-should-know/"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
+    "snippet": "Dec 15, 2025 · Discover leading AI training data providers, compare services, use cases, and learn how to choose the right partner for high quality AI datasets.",
+    "discovered_at": "2026-12-16T16:40:38Z"
+  },
+  {
+    "company_name": "Cosmos Partner Program",
+    "domain": "vastdata.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://www.vastdata.com/lp/become-a-partner"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
+    "snippet": "Join the VAST Data Cosmos Partner Program. Access tools, training, and co-sell support to build and grow a profitable AI data infrastructure practice.",
+    "discovered_at": "2026-12-16T16:40:38Z"
+  },
+  {
+    "company_name": "AI Sourcing Tools for Recruiters: 9 Best in 2027",
+    "domain": "secondtalent.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://www.secondtalent.com/resources/ai-sourcing-tools-for-recruiters/"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"contributor referral\" OR \"recruiters\" OR \"outsourcing\" AI data labeling platform",
+    "snippet": "Nov 24, 2026 · 9 AI sourcing tools for US recruiters in 2027, with USD prices checked Nov 24, Greenhouse, Lever and Workday support, and NYC bias-audit rules.",
+    "discovered_at": "2026-12-16T16:40:40Z"
+  },
+  {
+    "company_name": "Best AI contributor referral programs for international ...",
+    "domain": "sourcex.si",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://refer.sourcex.si/compare/best-ai-contributor-referral-programs-for-international-candidates"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"contributor referral\" OR \"recruiters\" OR \"outsourcing\" AI data labeling platform",
+    "snippet": "Dec 9, 2026 · Handshake AI Referral — Confirm referrer status and candidate eligibility for the actual AI fellowship or contract in that location. Maven expert referrals — Compare a specific expert-network opportunity for an international specialist after checking allowable countries and payment method.",
+    "discovered_at": "2026-12-16T16:40:40Z"
+  },
+  {
+    "company_name": "16 Best Candidate Sourcing Tools for Recruiters in 2026",
+    "domain": "metaview.ai",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://www.metaview.ai/resources/blog/candidate-sourcing-tools"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"contributor referral\" OR \"recruiters\" OR \"outsourcing\" AI data labeling platform",
+    "snippet": "Oct 26, 2026 · If the sourcing tool doesn't write candidate data back to your ATS, you pay for it twice: once in the license, once in the re-entry time. Look beyond candidate search. The best AI recruiting tools don't just find candidates. They can handle outreach, screening, and interview coordination, giving recruiters more time to focus on hiring decisions.",
+    "discovered_at": "2026-12-16T16:40:40Z"
+  },
+  {
+    "company_name": "Pin",
+    "domain": "pin.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://www.pin.com/blog/freelance-recruiting-platforms/"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"contributor referral\" OR \"recruiters\" OR \"outsourcing\" AI data labeling platform",
+    "snippet": "Jun 17, 2026 · The best freelance recruiting platforms in 2026 give companies on-demand access to independent recruiters without a full-time hire. Pin is the standout option, an AI recruiting platform that searches a database of 850M+ candidate profiles starting at $100/mo. That is a fraction of the 15-25% placement fees a freelance recruiter typically charges.",
+    "discovered_at": "2026-12-16T16:40:40Z"
+  }
+]
