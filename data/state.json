@@ -463,6 +463,122 @@
       ],
       "used_llm": false,
       "last_checked_at": "2026-12-16T16:42:10Z"
+    },
+    "natlawreview.com": {
+      "company_name": "Core AI Clauses for Vendor Agreements- Contract Architecture",
+      "domain": "natlawreview.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Core AI Clauses for Vendor Agreements- Contract Architecture across 0 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "",
+      "pages_crawled": [],
+      "used_llm": false,
+      "last_checked_at": "2026-12-18T11:58:13Z"
+    },
+    "databricks.com": {
+      "company_name": "Partner Program",
+      "domain": "databricks.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Partner Program across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://www.databricks.com/partners/partner-program",
+      "pages_crawled": [
+        "https://www.databricks.com/partners/partner-program",
+        "https://www.databricks.com/",
+        "https://login.databricks.com/?dbx_source=www&itm=main-cta-login&l=en-EN",
+        "https://www.databricks.com/developers"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-18T11:58:18Z"
+    },
+    "nejm.org": {
+      "company_name": "Nejm",
+      "domain": "nejm.org",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Nejm across 0 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "",
+      "pages_crawled": [],
+      "used_llm": false,
+      "last_checked_at": "2026-12-18T11:58:53Z"
+    },
+    "twine.net": {
+      "company_name": "Twine",
+      "domain": "twine.net",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "contributor_or_data_sale",
+      "fit_score": 52,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Twine across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://www.twine.net/blog/leading-global-providers-of-ai-training-data-you-should-know/",
+      "pages_crawled": [
+        "https://www.twine.net/blog/leading-global-providers-of-ai-training-data-you-should-know/",
+        "https://www.twine.net/blog/best-audio-annotation-and-labelling-services-for-ai-models/",
+        "https://www.twine.net/blog/leading-multimodal-data-collection-companies-for-ai-innovation/",
+        "https://www.twine.net/blog/best-voice-data-collection-services-for-ai-and-speech-models/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-18T11:59:10Z"
+    },
+    "vastdata.com": {
+      "company_name": "Cosmos Partner Program",
+      "domain": "vastdata.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Cosmos Partner Program across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://www.vastdata.com/lp/become-a-partner",
+      "pages_crawled": [
+        "https://www.vastdata.com/lp/become-a-partner",
+        "https://www.vastdata.com/?r=0",
+        "https://www.vastdata.com/platform/ai-os",
+        "https://www.vastdata.com/platform/how-it-works"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-18T11:59:45Z"
+    },
+    "secondtalent.com": {
+      "company_name": "AI Sourcing Tools for Recruiters: 9 Best in 2027",
+      "domain": "secondtalent.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for AI Sourcing Tools for Recruiters: 9 Best in 2027 across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://www.secondtalent.com/resources/ai-sourcing-tools-for-recruiters/",
+      "pages_crawled": [
+        "https://www.secondtalent.com/resources/ai-sourcing-tools-for-recruiters/",
+        "https://www.secondtalent.com/hire-developers/data-engineers/",
+        "https://www.secondtalent.com/hire-developers/machine-learning/",
+        "https://www.secondtalent.com/specialists/rlhf-specialist/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-18T12:00:20Z"
     }
   }
 }

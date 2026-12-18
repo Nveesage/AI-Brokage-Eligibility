@@ -1,77 +1,5 @@
 [
   {
-    "company_name": "Core AI Clauses for Vendor Agreements- Contract Architecture",
-    "domain": "natlawreview.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "seed_urls": [
-      "https://natlawreview.com/article/contract-architecture-core-ai-clauses-vendor-agreements"
-    ],
-    "source": "web_discovery",
-    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
-    "snippet": "Jun 23, 2026 · The contract should restrict the vendor’s use of customer data, prompts, inputs, and outputs for training or improving models unless the customer has expressly permitted such use. The default ...",
-    "discovered_at": "2026-12-16T16:40:38Z"
-  },
-  {
-    "company_name": "Partner Program",
-    "domain": "databricks.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "seed_urls": [
-      "https://www.databricks.com/partners/partner-program"
-    ],
-    "source": "web_discovery",
-    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
-    "snippet": "Partner with Databricks to deliver transformative data and AI solutions with training, technical support, and co-selling opportunities.",
-    "discovered_at": "2026-12-16T16:40:38Z"
-  },
-  {
-    "company_name": "Nejm",
-    "domain": "nejm.org",
-    "category": "Discovered AI Data / Referral Lead",
-    "seed_urls": [
-      "https://ai.nejm.org/doi/full/10.1056/AIp2500985"
-    ],
-    "source": "web_discovery",
-    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
-    "snippet": "Apr 23, 2026 · The framework identifies essential information across five core domains that HDOs should request — and vendors should disclose — to effectively evaluate vendor-developed AI systems: (1) system capabilities and intended use, (2) system performance and compliance, (3) data stewardship, (4) integration requirements, and (5) life cycle management.",
-    "discovered_at": "2026-12-16T16:40:38Z"
-  },
-  {
-    "company_name": "Twine",
-    "domain": "twine.net",
-    "category": "Discovered AI Data / Referral Lead",
-    "seed_urls": [
-      "https://www.twine.net/blog/leading-global-providers-of-ai-training-data-you-should-know/"
-    ],
-    "source": "web_discovery",
-    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
-    "snippet": "Dec 15, 2025 · Discover leading AI training data providers, compare services, use cases, and learn how to choose the right partner for high quality AI datasets.",
-    "discovered_at": "2026-12-16T16:40:38Z"
-  },
-  {
-    "company_name": "Cosmos Partner Program",
-    "domain": "vastdata.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "seed_urls": [
-      "https://www.vastdata.com/lp/become-a-partner"
-    ],
-    "source": "web_discovery",
-    "discovery_query": "\"vendor partner\" OR \"data supplier\" OR \"partner program\" AI training data OR LLM evaluation",
-    "snippet": "Join the VAST Data Cosmos Partner Program. Access tools, training, and co-sell support to build and grow a profitable AI data infrastructure practice.",
-    "discovered_at": "2026-12-16T16:40:38Z"
-  },
-  {
-    "company_name": "AI Sourcing Tools for Recruiters: 9 Best in 2027",
-    "domain": "secondtalent.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "seed_urls": [
-      "https://www.secondtalent.com/resources/ai-sourcing-tools-for-recruiters/"
-    ],
-    "source": "web_discovery",
-    "discovery_query": "\"contributor referral\" OR \"recruiters\" OR \"outsourcing\" AI data labeling platform",
-    "snippet": "Nov 24, 2026 · 9 AI sourcing tools for US recruiters in 2027, with USD prices checked Nov 24, Greenhouse, Lever and Workday support, and NYC bias-audit rules.",
-    "discovered_at": "2026-12-16T16:40:40Z"
-  },
-  {
     "company_name": "Best AI contributor referral programs for international ...",
     "domain": "sourcex.si",
     "category": "Discovered AI Data / Referral Lead",
@@ -106,5 +34,77 @@
     "discovery_query": "\"contributor referral\" OR \"recruiters\" OR \"outsourcing\" AI data labeling platform",
     "snippet": "Jun 17, 2026 · The best freelance recruiting platforms in 2026 give companies on-demand access to independent recruiters without a full-time hire. Pin is the standout option, an AI recruiting platform that searches a database of 850M+ candidate profiles starting at $100/mo. That is a fraction of the 15-25% placement fees a freelance recruiter typically charges.",
     "discovered_at": "2026-12-16T16:40:40Z"
+  },
+  {
+    "company_name": "Peoplemanagingpeople",
+    "domain": "peoplemanagingpeople.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://peoplemanagingpeople.com/tools/best-freelance-recruiting-platforms/"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"contributor referral\" OR \"recruiters\" OR \"outsourcing\" AI data labeling platform",
+    "snippet": "Aug 29, 2026 · 8. Skima.ai — Best for AI-driven candidate screening and parsing 9. LinkedIn Recruiter — Best for professional networking and job searching 10. Fiverr Pro — Best for project-based freelance services Finding the right freelance recruiting platform for your hiring needs can be time-consuming with so many options to choose from. Oct 5, 2026 · Find and contact candidates with the right sourcing tools. Compare features, pricing and use cases to choose the best fit for your recruiting team. Oct 26, 2026 · If the sourcing tool doesn't write candidate data back to your ATS, you pay for it twice: once in the license, once in the re-entry time. Look beyond candidate search. The best AI recruiting tools don't just find candidates. They can handle outreach, screening, and interview coordination, giving recruiters more time to focus on hiring decisions. How can AI sourcing help recruiters? Recruiters build searches, review profiles, choose candidates, and conduct outreach. AI sourcing platforms can take on more of that work. An AI sourcing agent can interpret a hiring brief, search for candidates, research and evaluate them, and refine its recommendations based on your feedback. What is Ai sourcing tool? AI sourcing is software that finds and ranks potential candidates for a role by matching a job brief against large profile databases. The candidates are often people who have not applied. Most tools also find contact details and send personal outreach. Does NYC Local Law 144 apply to AI sourcing tools? What are recruiting sourcing tools? Recruiting sourcing tools help recruiters find, evaluate, and engage potential candidates before they enter the traditional application process. They can include large candidate databases, search and enrichment platforms, outreach tools, and newer AI sourcing agents that actively find candidates on a recruiter's behalf. What is a freelance recruiting platform? Freelance recruiting platforms are marketplaces and software tools that let companies find, hire, and pay independent recruiters on demand. You engage them by the hour, by the project, or per placement, instead of retaining a traditional agency or adding headcount.",
+    "discovered_at": "2026-12-18T11:57:23Z"
+  },
+  {
+    "company_name": "AI Data Marketplaces: Where to Sell and How They Work",
+    "domain": "datavendor.ai",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://datavendor.ai/blog/ai-training-data-marketplaces"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"sell data\" OR \"voice data\" OR \"audio data\" OR \"image data\" AI training marketplace",
+    "snippet": "Sep 25, 2026 · An AI data marketplace helps people who own or create data reach teams that want to buy it. As a seller, you explain what you have, find out whether it fits a buyer's needs, and agree on price and delivery. We built DataVendor for sellers with code, data, and the skills to create training tasks. You can bring a package that is ready to sell, register a codebase before attaching its code, or ...",
+    "discovered_at": "2026-12-18T11:57:26Z"
+  },
+  {
+    "company_name": "How to Sell Data to AI Companies",
+    "domain": "troveo.ai",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://www.troveo.ai/resources/sell-data-to-ai-companies"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"sell data\" OR \"voice data\" OR \"audio data\" OR \"image data\" AI training marketplace",
+    "snippet": "Aug 29, 2026 · How to sell data to AI companies in 2026: who is buying, what actually sells, what deals pay, and how to find out what your company's data is worth.",
+    "discovered_at": "2026-12-18T11:57:26Z"
+  },
+  {
+    "company_name": "Where to sell AI training data: 10 brokers compared (2026)",
+    "domain": "grokked.ai",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://grokked.ai/en/guides/best-ai-training-data-brokers"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"sell data\" OR \"voice data\" OR \"audio data\" OR \"image data\" AI training marketplace",
+    "snippet": "Oct 6, 2026 · Where to sell your company data to AI: we compared 10 services that pay companies for AI training data on payout, fees, de-identification and location.",
+    "discovered_at": "2026-12-18T11:57:26Z"
+  },
+  {
+    "company_name": "Sell Text, Image, Video and Audio Data to AI",
+    "domain": "corpusmarket.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://corpusmarket.com/sell-text-image-and-audio-data"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"sell data\" OR \"voice data\" OR \"audio data\" OR \"image data\" AI training marketplace",
+    "snippet": "Call recordings, podcasts, image libraries, video and text – how content licenses for AI training work. You keep ownership.",
+    "discovered_at": "2026-12-18T11:57:26Z"
+  },
+  {
+    "company_name": "We buy data: we accept all types of data",
+    "domain": "grepped.ai",
+    "category": "Discovered AI Data / Referral Lead",
+    "seed_urls": [
+      "https://www.grepped.ai/sell-data/"
+    ],
+    "source": "web_discovery",
+    "discovery_query": "\"sell data\" OR \"voice data\" OR \"audio data\" OR \"image data\" AI training marketplace",
+    "snippet": "Grepped accepts all types of data for AI training: email, CRM, code, call recordings, video, CAD, sensor data and more. Free to find out. Email e@grepped.ai.",
+    "discovered_at": "2026-12-18T11:57:26Z"
   }
 ]

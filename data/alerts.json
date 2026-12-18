@@ -1,102 +1,97 @@
 [
   {
-    "company_name": "Handshake AI Fellowship Referral Program Terms of Service",
-    "domain": "joinhandshake.com",
+    "company_name": "Core AI Clauses for Vendor Agreements- Contract Architecture",
+    "domain": "natlawreview.com",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
-    "opportunity_type": "referral_program",
-    "fit_score": 72,
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Handshake AI Fellowship Referral Program Terms of Service across 0 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Core AI Clauses for Vendor Agreements- Contract Architecture across 0 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
     "source_url": "",
     "pages_crawled": [],
     "used_llm": false,
-    "last_checked_at": "2026-12-16T16:41:32Z"
+    "last_checked_at": "2026-12-18T11:58:13Z"
   },
   {
-    "company_name": "ALLSTARSIT Referral Program",
-    "domain": "allstarsit.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "referral_program",
-    "fit_score": 72,
-    "geographic_status": "mentions_nigeria_or_africa",
-    "summary": "Keyword fallback assessment for ALLSTARSIT Referral Program across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: mentions_nigeria_or_africa.",
-    "source_url": "https://www.allstarsit.com/careers/referral-program",
-    "pages_crawled": [
-      "https://www.allstarsit.com/careers/referral-program",
-      "https://www.allstarsit.com/expertise",
-      "https://www.allstarsit.com/industries",
-      "https://www.allstarsit.com/services/ai-data-operations"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-16T16:41:33Z"
-  },
-  {
-    "company_name": "Theinterviewguys",
-    "domain": "theinterviewguys.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "referral_program",
-    "fit_score": 72,
-    "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for Theinterviewguys across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://blog.theinterviewguys.com/best-ai-data-labeling-and-annotation-jobs/",
-    "pages_crawled": [
-      "https://blog.theinterviewguys.com/best-ai-data-labeling-and-annotation-jobs/",
-      "https://blog.theinterviewguys.com/universities-and-colleges-that-reference-the-interview-guys/",
-      "https://blog.theinterviewguys.com/essential-ai-skills/",
-      "https://blog.theinterviewguys.com/about/"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-16T16:41:34Z"
-  },
-  {
-    "company_name": "AI Training Data Company",
-    "domain": "opentrain.ai",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for AI Training Data Company across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://www.opentrain.ai/",
-    "pages_crawled": [
-      "https://www.opentrain.ai/",
-      "https://www.opentrain.ai/jobs/data-annotation/",
-      "https://www.opentrain.ai/app/post-a-job",
-      "https://www.opentrain.ai/app?key=signup&q=labeler"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-16T16:41:35Z"
-  },
-  {
-    "company_name": "Channel Program Intelligence: How IT Vendor Partner ...",
-    "domain": "crn.com",
+    "company_name": "Partner Program",
+    "domain": "databricks.com",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Channel Program Intelligence: How IT Vendor Partner ... across 4 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Partner Program across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.crn.com/news/channel-news/2026/channel-program-intelligence-how-it-vendor-partner-programs-are-supporting-ai-solutions",
+    "source_url": "https://www.databricks.com/partners/partner-program",
     "pages_crawled": [
-      "https://www.crn.com/news/channel-news/2026/channel-program-intelligence-how-it-vendor-partner-programs-are-supporting-ai-solutions",
-      "https://www.crn.com/partner-program-guide/ppg2026",
-      "https://www.crn.com/partner-program-guide/ppg2026-details?c=3",
-      "https://www.crn.com/news/channel-news/2026/power-to-the-channel-the-crn-2026-partner-program-guide"
+      "https://www.databricks.com/partners/partner-program",
+      "https://www.databricks.com/",
+      "https://login.databricks.com/?dbx_source=www&itm=main-cta-login&l=en-EN",
+      "https://www.databricks.com/developers"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-16T16:42:10Z"
+    "last_checked_at": "2026-12-18T11:58:18Z"
+  },
+  {
+    "company_name": "Nejm",
+    "domain": "nejm.org",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for Nejm across 0 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "",
+    "pages_crawled": [],
+    "used_llm": false,
+    "last_checked_at": "2026-12-18T11:58:53Z"
+  },
+  {
+    "company_name": "Cosmos Partner Program",
+    "domain": "vastdata.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "global_or_open",
+    "summary": "Keyword fallback assessment for Cosmos Partner Program across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: global_or_open.",
+    "source_url": "https://www.vastdata.com/lp/become-a-partner",
+    "pages_crawled": [
+      "https://www.vastdata.com/lp/become-a-partner",
+      "https://www.vastdata.com/?r=0",
+      "https://www.vastdata.com/platform/ai-os",
+      "https://www.vastdata.com/platform/how-it-works"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-18T11:59:45Z"
+  },
+  {
+    "company_name": "AI Sourcing Tools for Recruiters: 9 Best in 2027",
+    "domain": "secondtalent.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for AI Sourcing Tools for Recruiters: 9 Best in 2027 across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "https://www.secondtalent.com/resources/ai-sourcing-tools-for-recruiters/",
+    "pages_crawled": [
+      "https://www.secondtalent.com/resources/ai-sourcing-tools-for-recruiters/",
+      "https://www.secondtalent.com/hire-developers/data-engineers/",
+      "https://www.secondtalent.com/hire-developers/machine-learning/",
+      "https://www.secondtalent.com/specialists/rlhf-specialist/"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-18T12:00:20Z"
   }
 ]
