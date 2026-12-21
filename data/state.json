@@ -579,6 +579,127 @@
       ],
       "used_llm": false,
       "last_checked_at": "2026-12-18T12:00:20Z"
+    },
+    "sourcex.si": {
+      "company_name": "Best AI contributor referral programs for international ...",
+      "domain": "sourcex.si",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "referral_program",
+      "fit_score": 72,
+      "geographic_status": "mentions_nigeria_or_africa",
+      "summary": "Keyword fallback assessment for Best AI contributor referral programs for international ... across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: mentions_nigeria_or_africa.",
+      "source_url": "https://refer.sourcex.si/compare/best-ai-contributor-referral-programs-for-international-candidates",
+      "pages_crawled": [
+        "https://refer.sourcex.si/compare/best-ai-contributor-referral-programs-for-international-candidates",
+        "https://refer.sourcex.si/",
+        "https://refer.sourcex.si/how-it-works",
+        "https://refer.sourcex.si/who-qualifies"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-21T14:11:45Z"
+    },
+    "metaview.ai": {
+      "company_name": "16 Best Candidate Sourcing Tools for Recruiters in 2026",
+      "domain": "metaview.ai",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 15,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Metaview is a B2B AI recruiting and interview intelligence SaaS platform (including its autonomous outbound sourcing product, fillmore) designed for recruiting teams, not an AI data or contributor sourcing marketplace. Although a 'Referral Program' link appears in the site footer, the crawled excerpts provide no details on any referral, vendor, or data-supply programme.",
+      "broker_angle": "There is no evidenced AI data contributor, expert-sourcing, or agency vendor programme in these excerpts. A Nigerian recruiting brokerage could only evaluate Metaview as a sourcing software tool or check the footer 'Referral Program' page directly to see if it pays B2B SaaS customer referral commissions.",
+      "eligibility_notes": "No payout terms, eligibility criteria, or geographic restrictions for Nigeria or other regions are stated in the crawled excerpts. The SmartRecruiters integration page only lists a 'Referral Program' footer link and security/privacy compliance frameworks (SOC 2 Type II, GDPR, CCPA, LGPD, PIPEDA).",
+      "source_url": "https://www.metaview.ai/integrations/smartrecruiters?ref=content.metaview.ai",
+      "pages_crawled": [
+        "https://www.metaview.ai/resources/blog/candidate-sourcing-tools",
+        "https://www.metaview.ai/integrations/smartrecruiters?ref=content.metaview.ai",
+        "https://www.metaview.ai/home/ads/linkedin-recruiter-alternative?ref=content.metaview.ai",
+        "https://www.metaview.ai/resources/blog/linkedin-recruiter-pricing?ref=content.metaview.ai"
+      ],
+      "used_llm": true,
+      "last_checked_at": "2026-12-21T14:12:14Z"
+    },
+    "pin.com": {
+      "company_name": "Pin",
+      "domain": "pin.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Pin across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://www.pin.com/blog/freelance-recruiting-platforms/",
+      "pages_crawled": [
+        "https://www.pin.com/blog/freelance-recruiting-platforms/",
+        "https://www.pin.com/built-for/agencies/",
+        "https://www.pin.com/compare/pin-vs-linkedin-recruiter/",
+        "https://www.pin.com/blog/tag/agencies/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-21T14:12:15Z"
+    },
+    "peoplemanagingpeople.com": {
+      "company_name": "Peoplemanagingpeople",
+      "domain": "peoplemanagingpeople.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Peoplemanagingpeople across 0 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "",
+      "pages_crawled": [],
+      "used_llm": false,
+      "last_checked_at": "2026-12-21T14:12:50Z"
+    },
+    "datavendor.ai": {
+      "company_name": "AI Data Marketplaces: Where to Sell and How They Work",
+      "domain": "datavendor.ai",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for AI Data Marketplaces: Where to Sell and How They Work across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://datavendor.ai/blog/ai-training-data-marketplaces",
+      "pages_crawled": [
+        "https://datavendor.ai/blog/ai-training-data-marketplaces",
+        "https://datavendor.ai/home",
+        "https://datavendor.ai/buy",
+        "https://docs.datavendor.ai/introduction"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-21T14:13:25Z"
+    },
+    "troveo.ai": {
+      "company_name": "How to Sell Data to AI Companies",
+      "domain": "troveo.ai",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for How to Sell Data to AI Companies across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://www.troveo.ai/resources/sell-data-to-ai-companies",
+      "pages_crawled": [
+        "https://www.troveo.ai/resources/sell-data-to-ai-companies",
+        "https://www.troveo.ai/business-data",
+        "https://www.troveo.ai/snapshots",
+        "https://www.troveo.ai/datasets"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-21T14:13:29Z"
     }
   }
 }

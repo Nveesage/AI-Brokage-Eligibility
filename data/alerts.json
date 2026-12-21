@@ -1,97 +1,102 @@
 [
   {
-    "company_name": "Core AI Clauses for Vendor Agreements- Contract Architecture",
-    "domain": "natlawreview.com",
+    "company_name": "Best AI contributor referral programs for international ...",
+    "domain": "sourcex.si",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "referral_program",
+    "fit_score": 72,
+    "geographic_status": "mentions_nigeria_or_africa",
+    "summary": "Keyword fallback assessment for Best AI contributor referral programs for international ... across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: mentions_nigeria_or_africa.",
+    "source_url": "https://refer.sourcex.si/compare/best-ai-contributor-referral-programs-for-international-candidates",
+    "pages_crawled": [
+      "https://refer.sourcex.si/compare/best-ai-contributor-referral-programs-for-international-candidates",
+      "https://refer.sourcex.si/",
+      "https://refer.sourcex.si/how-it-works",
+      "https://refer.sourcex.si/who-qualifies"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-21T14:11:45Z"
+  },
+  {
+    "company_name": "Pin",
+    "domain": "pin.com",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Core AI Clauses for Vendor Agreements- Contract Architecture across 0 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Pin across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "https://www.pin.com/blog/freelance-recruiting-platforms/",
+    "pages_crawled": [
+      "https://www.pin.com/blog/freelance-recruiting-platforms/",
+      "https://www.pin.com/built-for/agencies/",
+      "https://www.pin.com/compare/pin-vs-linkedin-recruiter/",
+      "https://www.pin.com/blog/tag/agencies/"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-21T14:12:15Z"
+  },
+  {
+    "company_name": "Peoplemanagingpeople",
+    "domain": "peoplemanagingpeople.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for Peoplemanagingpeople across 0 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
     "source_url": "",
     "pages_crawled": [],
     "used_llm": false,
-    "last_checked_at": "2026-12-18T11:58:13Z"
+    "last_checked_at": "2026-12-21T14:12:50Z"
   },
   {
-    "company_name": "Partner Program",
-    "domain": "databricks.com",
+    "company_name": "AI Data Marketplaces: Where to Sell and How They Work",
+    "domain": "datavendor.ai",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Partner Program across 4 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for AI Data Marketplaces: Where to Sell and How They Work across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.databricks.com/partners/partner-program",
+    "source_url": "https://datavendor.ai/blog/ai-training-data-marketplaces",
     "pages_crawled": [
-      "https://www.databricks.com/partners/partner-program",
-      "https://www.databricks.com/",
-      "https://login.databricks.com/?dbx_source=www&itm=main-cta-login&l=en-EN",
-      "https://www.databricks.com/developers"
+      "https://datavendor.ai/blog/ai-training-data-marketplaces",
+      "https://datavendor.ai/home",
+      "https://datavendor.ai/buy",
+      "https://docs.datavendor.ai/introduction"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-18T11:58:18Z"
+    "last_checked_at": "2026-12-21T14:13:25Z"
   },
   {
-    "company_name": "Nejm",
-    "domain": "nejm.org",
+    "company_name": "How to Sell Data to AI Companies",
+    "domain": "troveo.ai",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Nejm across 0 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for How to Sell Data to AI Companies across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "",
-    "pages_crawled": [],
-    "used_llm": false,
-    "last_checked_at": "2026-12-18T11:58:53Z"
-  },
-  {
-    "company_name": "Cosmos Partner Program",
-    "domain": "vastdata.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for Cosmos Partner Program across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://www.vastdata.com/lp/become-a-partner",
+    "source_url": "https://www.troveo.ai/resources/sell-data-to-ai-companies",
     "pages_crawled": [
-      "https://www.vastdata.com/lp/become-a-partner",
-      "https://www.vastdata.com/?r=0",
-      "https://www.vastdata.com/platform/ai-os",
-      "https://www.vastdata.com/platform/how-it-works"
+      "https://www.troveo.ai/resources/sell-data-to-ai-companies",
+      "https://www.troveo.ai/business-data",
+      "https://www.troveo.ai/snapshots",
+      "https://www.troveo.ai/datasets"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-18T11:59:45Z"
-  },
-  {
-    "company_name": "AI Sourcing Tools for Recruiters: 9 Best in 2027",
-    "domain": "secondtalent.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for AI Sourcing Tools for Recruiters: 9 Best in 2027 across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.secondtalent.com/resources/ai-sourcing-tools-for-recruiters/",
-    "pages_crawled": [
-      "https://www.secondtalent.com/resources/ai-sourcing-tools-for-recruiters/",
-      "https://www.secondtalent.com/hire-developers/data-engineers/",
-      "https://www.secondtalent.com/hire-developers/machine-learning/",
-      "https://www.secondtalent.com/specialists/rlhf-specialist/"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-18T12:00:20Z"
+    "last_checked_at": "2026-12-21T14:13:29Z"
   }
 ]
