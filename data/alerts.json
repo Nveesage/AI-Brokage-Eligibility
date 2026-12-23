@@ -1,102 +1,105 @@
 [
   {
-    "company_name": "Best AI contributor referral programs for international ...",
-    "domain": "sourcex.si",
+    "company_name": "Where to sell AI training data: 10 brokers compared (2026)",
+    "domain": "grokked.ai",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
     "opportunity_type": "referral_program",
     "fit_score": 72,
-    "geographic_status": "mentions_nigeria_or_africa",
-    "summary": "Keyword fallback assessment for Best AI contributor referral programs for international ... across 4 crawled page(s); review linked pages to confirm details.",
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for Where to sell AI training data: 10 brokers compared (2026) across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: mentions_nigeria_or_africa.",
-    "source_url": "https://refer.sourcex.si/compare/best-ai-contributor-referral-programs-for-international-candidates",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "https://grokked.ai/en/guides/best-ai-training-data-brokers",
     "pages_crawled": [
-      "https://refer.sourcex.si/compare/best-ai-contributor-referral-programs-for-international-candidates",
-      "https://refer.sourcex.si/",
-      "https://refer.sourcex.si/how-it-works",
-      "https://refer.sourcex.si/who-qualifies"
+      "https://grokked.ai/en/guides/best-ai-training-data-brokers",
+      "https://grokked.ai/en/referrals",
+      "https://grokked.ai/en/legal/terms",
+      "https://grokked.ai/en/legal/dpa"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-21T14:11:45Z"
+    "last_checked_at": "2026-12-23T13:04:43Z"
   },
   {
-    "company_name": "Pin",
-    "domain": "pin.com",
+    "company_name": "Sell Text, Image, Video and Audio Data to AI",
+    "domain": "corpusmarket.com",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Pin across 4 crawled page(s); review linked pages to confirm details.",
+    "geographic_status": "global_or_open",
+    "summary": "Keyword fallback assessment for Sell Text, Image, Video and Audio Data to AI across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.pin.com/blog/freelance-recruiting-platforms/",
+    "eligibility_notes": "Geographic signal: global_or_open.",
+    "source_url": "https://corpusmarket.com/sell-text-image-and-audio-data",
     "pages_crawled": [
-      "https://www.pin.com/blog/freelance-recruiting-platforms/",
-      "https://www.pin.com/built-for/agencies/",
-      "https://www.pin.com/compare/pin-vs-linkedin-recruiter/",
-      "https://www.pin.com/blog/tag/agencies/"
+      "https://corpusmarket.com/sell-text-image-and-audio-data",
+      "https://corpusmarket.com/",
+      "https://corpusmarket.com/sell-data-to-ai-companies",
+      "https://corpusmarket.com/submit-data"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-21T14:12:15Z"
+    "last_checked_at": "2026-12-23T13:04:44Z"
   },
   {
-    "company_name": "Peoplemanagingpeople",
-    "domain": "peoplemanagingpeople.com",
+    "company_name": "We buy data: we accept all types of data",
+    "domain": "grepped.ai",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
+    "opportunity_type": "referral_program",
+    "fit_score": 72,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Peoplemanagingpeople across 0 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for We buy data: we accept all types of data across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "",
-    "pages_crawled": [],
-    "used_llm": false,
-    "last_checked_at": "2026-12-21T14:12:50Z"
-  },
-  {
-    "company_name": "AI Data Marketplaces: Where to Sell and How They Work",
-    "domain": "datavendor.ai",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for AI Data Marketplaces: Where to Sell and How They Work across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://datavendor.ai/blog/ai-training-data-marketplaces",
+    "source_url": "https://www.grepped.ai/sell-data/",
     "pages_crawled": [
-      "https://datavendor.ai/blog/ai-training-data-marketplaces",
-      "https://datavendor.ai/home",
-      "https://datavendor.ai/buy",
-      "https://docs.datavendor.ai/introduction"
+      "https://www.grepped.ai/sell-data/",
+      "https://www.grepped.ai/value/",
+      "https://www.grepped.ai/partners/",
+      "https://www.grepped.ai/datasets/"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-21T14:13:25Z"
+    "last_checked_at": "2026-12-23T13:04:46Z"
   },
   {
-    "company_name": "How to Sell Data to AI Companies",
-    "domain": "troveo.ai",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
+    "company_name": "Outlier AI",
+    "domain": "outlier.ai",
+    "category": "AI Training & Contributor Network",
+    "queue_type": "seed",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for How to Sell Data to AI Companies across 4 crawled page(s); review linked pages to confirm details.",
+    "geographic_status": "global_or_open",
+    "summary": "Keyword fallback assessment for Outlier AI across 3 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.troveo.ai/resources/sell-data-to-ai-companies",
+    "eligibility_notes": "Geographic signal: global_or_open.",
+    "source_url": "https://outlier.ai",
     "pages_crawled": [
-      "https://www.troveo.ai/resources/sell-data-to-ai-companies",
-      "https://www.troveo.ai/business-data",
-      "https://www.troveo.ai/snapshots",
-      "https://www.troveo.ai/datasets"
+      "https://outlier.ai",
+      "https://app.outlier.ai/opportunities/4752039005",
+      "https://outlier.ai/legal/terms-of-use"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-21T14:13:29Z"
+    "last_checked_at": "2026-12-23T13:05:21Z"
+  },
+  {
+    "company_name": "TELUS Digital (AI Data Solutions)",
+    "domain": "telusdigital.com",
+    "category": "AI Data Collection & Annotation",
+    "queue_type": "seed",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "global_or_open",
+    "summary": "Keyword fallback assessment for TELUS Digital (AI Data Solutions) across 3 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: global_or_open.",
+    "source_url": "https://www.telusdigital.com/solutions/data-for-ai-training",
+    "pages_crawled": [
+      "https://www.telusdigital.com/solutions/data-for-ai-training",
+      "https://www.telusdigital.com/solutions/contact-center-outsourcing",
+      "https://www.telusdigital.com/solutions/contact-center-outsourcing/customer-service"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-23T13:05:24Z"
   }
 ]
