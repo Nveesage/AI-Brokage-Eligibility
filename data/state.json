@@ -823,6 +823,127 @@
       ],
       "used_llm": false,
       "last_checked_at": "2026-12-23T13:05:24Z"
+    },
+    "invisible.co": {
+      "company_name": "Invisible Technologies",
+      "domain": "invisible.co",
+      "category": "AI Operations & Data Training",
+      "queue_type": "seed",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Invisible Technologies across 2 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://invisibletech.ai/",
+      "pages_crawled": [
+        "https://invisibletech.ai/",
+        "https://invisibletech.ai/join-us"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-25T13:00:55Z"
+    },
+    "snorkel.ai": {
+      "company_name": "Snorkel AI",
+      "domain": "snorkel.ai",
+      "category": "Programmatic AI Data & Evaluation",
+      "queue_type": "seed",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Snorkel AI across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://snorkel.ai",
+      "pages_crawled": [
+        "https://snorkel.ai",
+        "https://snorkel.ai/partners/",
+        "https://snorkel.ai/how-it-works/",
+        "https://snorkel.ai/data-development/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-25T13:01:30Z"
+    },
+    "surgehq.ai": {
+      "company_name": "Surge AI",
+      "domain": "surgehq.ai",
+      "category": "RLHF & Frontier AI Data",
+      "queue_type": "seed",
+      "opportunity_type": "contributor_or_data_sale",
+      "fit_score": 52,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Surge AI across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://surgehq.ai/",
+      "pages_crawled": [
+        "https://surgehq.ai/",
+        "https://surgehq.ai/careers",
+        "https://app.surgehq.ai/surge-privacy-policy",
+        "https://app.surgehq.ai/terms-of-use"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-25T13:02:05Z"
+    },
+    "labelbox.com": {
+      "company_name": "Labelbox",
+      "domain": "labelbox.com",
+      "category": "AI Data Factory & Alignerr Network",
+      "queue_type": "seed",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 15,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Labelbox across 3 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://labelbox.com",
+      "pages_crawled": [
+        "https://labelbox.com",
+        "https://www.alignerr.com/",
+        "https://recursion.labelbox.com"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-25T13:02:06Z"
+    },
+    "defined.ai": {
+      "company_name": "Defined.ai",
+      "domain": "defined.ai",
+      "category": "AI Data Marketplace & Speech/Multimodal Data",
+      "queue_type": "seed",
+      "opportunity_type": "contributor_or_data_sale",
+      "fit_score": 52,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Defined.ai across 2 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://defined.ai/",
+      "pages_crawled": [
+        "https://defined.ai/",
+        "https://catalog.defined.ai/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-25T13:02:31Z"
+    },
+    "shaip.com": {
+      "company_name": "Shaip",
+      "domain": "shaip.com",
+      "category": "Healthcare & Conversational AI Data",
+      "queue_type": "seed",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Shaip across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://www.shaip.com",
+      "pages_crawled": [
+        "https://www.shaip.com",
+        "https://www.shaip.com/partners/",
+        "https://www.shaip.com/training-data/",
+        "https://www.shaip.com/offerings/data-collection/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-25T13:02:31Z"
     }
   }
 }

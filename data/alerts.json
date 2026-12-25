@@ -1,105 +1,63 @@
 [
   {
-    "company_name": "Where to sell AI training data: 10 brokers compared (2026)",
-    "domain": "grokked.ai",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "referral_program",
-    "fit_score": 72,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Where to sell AI training data: 10 brokers compared (2026) across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://grokked.ai/en/guides/best-ai-training-data-brokers",
-    "pages_crawled": [
-      "https://grokked.ai/en/guides/best-ai-training-data-brokers",
-      "https://grokked.ai/en/referrals",
-      "https://grokked.ai/en/legal/terms",
-      "https://grokked.ai/en/legal/dpa"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-23T13:04:43Z"
-  },
-  {
-    "company_name": "Sell Text, Image, Video and Audio Data to AI",
-    "domain": "corpusmarket.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
+    "company_name": "Invisible Technologies",
+    "domain": "invisible.co",
+    "category": "AI Operations & Data Training",
+    "queue_type": "seed",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
-    "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for Sell Text, Image, Video and Audio Data to AI across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://corpusmarket.com/sell-text-image-and-audio-data",
-    "pages_crawled": [
-      "https://corpusmarket.com/sell-text-image-and-audio-data",
-      "https://corpusmarket.com/",
-      "https://corpusmarket.com/sell-data-to-ai-companies",
-      "https://corpusmarket.com/submit-data"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-23T13:04:44Z"
-  },
-  {
-    "company_name": "We buy data: we accept all types of data",
-    "domain": "grepped.ai",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "referral_program",
-    "fit_score": 72,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for We buy data: we accept all types of data across 4 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Invisible Technologies across 2 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.grepped.ai/sell-data/",
+    "source_url": "https://invisibletech.ai/",
     "pages_crawled": [
-      "https://www.grepped.ai/sell-data/",
-      "https://www.grepped.ai/value/",
-      "https://www.grepped.ai/partners/",
-      "https://www.grepped.ai/datasets/"
+      "https://invisibletech.ai/",
+      "https://invisibletech.ai/join-us"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-23T13:04:46Z"
+    "last_checked_at": "2026-12-25T13:00:55Z"
   },
   {
-    "company_name": "Outlier AI",
-    "domain": "outlier.ai",
-    "category": "AI Training & Contributor Network",
+    "company_name": "Snorkel AI",
+    "domain": "snorkel.ai",
+    "category": "Programmatic AI Data & Evaluation",
+    "queue_type": "seed",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for Snorkel AI across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "https://snorkel.ai",
+    "pages_crawled": [
+      "https://snorkel.ai",
+      "https://snorkel.ai/partners/",
+      "https://snorkel.ai/how-it-works/",
+      "https://snorkel.ai/data-development/"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-25T13:01:30Z"
+  },
+  {
+    "company_name": "Shaip",
+    "domain": "shaip.com",
+    "category": "Healthcare & Conversational AI Data",
     "queue_type": "seed",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for Outlier AI across 3 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Shaip across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://outlier.ai",
+    "source_url": "https://www.shaip.com",
     "pages_crawled": [
-      "https://outlier.ai",
-      "https://app.outlier.ai/opportunities/4752039005",
-      "https://outlier.ai/legal/terms-of-use"
+      "https://www.shaip.com",
+      "https://www.shaip.com/partners/",
+      "https://www.shaip.com/training-data/",
+      "https://www.shaip.com/offerings/data-collection/"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-23T13:05:21Z"
-  },
-  {
-    "company_name": "TELUS Digital (AI Data Solutions)",
-    "domain": "telusdigital.com",
-    "category": "AI Data Collection & Annotation",
-    "queue_type": "seed",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for TELUS Digital (AI Data Solutions) across 3 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://www.telusdigital.com/solutions/data-for-ai-training",
-    "pages_crawled": [
-      "https://www.telusdigital.com/solutions/data-for-ai-training",
-      "https://www.telusdigital.com/solutions/contact-center-outsourcing",
-      "https://www.telusdigital.com/solutions/contact-center-outsourcing/customer-service"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-23T13:05:24Z"
+    "last_checked_at": "2026-12-25T13:02:31Z"
   }
 ]
