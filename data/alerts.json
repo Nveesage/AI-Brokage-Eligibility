@@ -1,63 +1,81 @@
 [
   {
-    "company_name": "Invisible Technologies",
-    "domain": "invisible.co",
-    "category": "AI Operations & Data Training",
-    "queue_type": "seed",
+    "company_name": "Top 10 Referral AI",
+    "domain": "bing.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "referral_program",
+    "fit_score": 72,
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for Top 10 Referral AI across 0 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "",
+    "pages_crawled": [],
+    "used_llm": false,
+    "last_checked_at": "2026-12-28T15:33:33Z"
+  },
+  {
+    "company_name": "Top 10 AI Recruiting Firms and AI Recruiters for 2026",
+    "domain": "alphaapexgroup.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Invisible Technologies across 2 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Top 10 AI Recruiting Firms and AI Recruiters for 2026 across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://invisibletech.ai/",
+    "source_url": "https://www.alphaapexgroup.com/blog/ai-recruiting-firms",
     "pages_crawled": [
-      "https://invisibletech.ai/",
-      "https://invisibletech.ai/join-us"
+      "https://www.alphaapexgroup.com/blog/ai-recruiting-firms",
+      "https://www.alphaapexgroup.com/rpo",
+      "https://www.alphaapexgroup.com/data-centers",
+      "https://www.alphaapexgroup.com/partnerships"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-25T13:00:55Z"
+    "last_checked_at": "2026-12-28T15:34:08Z"
   },
   {
-    "company_name": "Snorkel AI",
-    "domain": "snorkel.ai",
-    "category": "Programmatic AI Data & Evaluation",
-    "queue_type": "seed",
+    "company_name": "AI for Recruiting: 15 Best Platforms for 2027",
+    "domain": "monday.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Snorkel AI across 4 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for AI for Recruiting: 15 Best Platforms for 2027 across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://snorkel.ai",
+    "source_url": "https://monday.com/blog/ai-agents/ai-for-recruiting/",
     "pages_crawled": [
-      "https://snorkel.ai",
-      "https://snorkel.ai/partners/",
-      "https://snorkel.ai/how-it-works/",
-      "https://snorkel.ai/data-development/"
+      "https://monday.com/blog/ai-agents/ai-for-recruiting/",
+      "https://monday.com/p/partner-solution/human-resource-information-system-hris/",
+      "https://monday.com/trustcenter/privacy",
+      "https://monday.com/w/partnership"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-25T13:01:30Z"
+    "last_checked_at": "2026-12-28T15:34:43Z"
   },
   {
-    "company_name": "Shaip",
-    "domain": "shaip.com",
-    "category": "Healthcare & Conversational AI Data",
-    "queue_type": "seed",
+    "company_name": "AI Recruitment Agencies for AI and ML Talent: 22 Compared",
+    "domain": "jake-jorgovan.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for Shaip across 4 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for AI Recruitment Agencies for AI and ML Talent: 22 Compared across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://www.shaip.com",
+    "source_url": "https://jake-jorgovan.com/blog/artificial-intelligence-recruiters",
     "pages_crawled": [
-      "https://www.shaip.com",
-      "https://www.shaip.com/partners/",
-      "https://www.shaip.com/training-data/",
-      "https://www.shaip.com/offerings/data-collection/"
+      "https://jake-jorgovan.com/blog/artificial-intelligence-recruiters",
+      "https://jake-jorgovan.com/blog/hedge-fund-recruiters",
+      "https://jake-jorgovan.com/blog/data-analytics-recruiters",
+      "https://jake-jorgovan.com/privacy"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-25T13:02:31Z"
+    "last_checked_at": "2026-12-28T15:34:44Z"
   }
 ]

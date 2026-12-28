@@ -944,6 +944,127 @@
       ],
       "used_llm": false,
       "last_checked_at": "2026-12-25T13:02:31Z"
+    },
+    "dataannotationjobs.org": {
+      "company_name": "Data Annotation Jobs: Find Remote AI Work, Grow Your Career",
+      "domain": "dataannotationjobs.org",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "contributor_or_data_sale",
+      "fit_score": 52,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Data Annotation Jobs: Find Remote AI Work, Grow Your Career across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://dataannotationjobs.org/",
+      "pages_crawled": [
+        "https://dataannotationjobs.org/",
+        "https://dataannotationjobs.org/jobs",
+        "https://dataannotationjobs.org/companies",
+        "https://dataannotationjobs.org/courses"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-28T15:32:58Z"
+    },
+    "bing.com": {
+      "company_name": "Top 10 Referral AI",
+      "domain": "bing.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "referral_program",
+      "fit_score": 72,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Top 10 Referral AI across 0 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "",
+      "pages_crawled": [],
+      "used_llm": false,
+      "last_checked_at": "2026-12-28T15:33:33Z"
+    },
+    "alphaapexgroup.com": {
+      "company_name": "Top 10 AI Recruiting Firms and AI Recruiters for 2026",
+      "domain": "alphaapexgroup.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Top 10 AI Recruiting Firms and AI Recruiters for 2026 across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://www.alphaapexgroup.com/blog/ai-recruiting-firms",
+      "pages_crawled": [
+        "https://www.alphaapexgroup.com/blog/ai-recruiting-firms",
+        "https://www.alphaapexgroup.com/rpo",
+        "https://www.alphaapexgroup.com/data-centers",
+        "https://www.alphaapexgroup.com/partnerships"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-28T15:34:08Z"
+    },
+    "monday.com": {
+      "company_name": "AI for Recruiting: 15 Best Platforms for 2027",
+      "domain": "monday.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for AI for Recruiting: 15 Best Platforms for 2027 across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://monday.com/blog/ai-agents/ai-for-recruiting/",
+      "pages_crawled": [
+        "https://monday.com/blog/ai-agents/ai-for-recruiting/",
+        "https://monday.com/p/partner-solution/human-resource-information-system-hris/",
+        "https://monday.com/trustcenter/privacy",
+        "https://monday.com/w/partnership"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-28T15:34:43Z"
+    },
+    "jake-jorgovan.com": {
+      "company_name": "AI Recruitment Agencies for AI and ML Talent: 22 Compared",
+      "domain": "jake-jorgovan.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for AI Recruitment Agencies for AI and ML Talent: 22 Compared across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://jake-jorgovan.com/blog/artificial-intelligence-recruiters",
+      "pages_crawled": [
+        "https://jake-jorgovan.com/blog/artificial-intelligence-recruiters",
+        "https://jake-jorgovan.com/blog/hedge-fund-recruiters",
+        "https://jake-jorgovan.com/blog/data-analytics-recruiters",
+        "https://jake-jorgovan.com/privacy"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-28T15:34:44Z"
+    },
+    "aihr.com": {
+      "company_name": "Aihr",
+      "domain": "aihr.com",
+      "category": "Discovered AI Data / Referral Lead",
+      "queue_type": "discovered",
+      "opportunity_type": "unclear_or_none",
+      "fit_score": 15,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Aihr across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://www.aihr.com/blog/ai-agents-for-recruiting/",
+      "pages_crawled": [
+        "https://www.aihr.com/blog/ai-agents-for-recruiting/",
+        "https://www.aihr.com/courses/hr-business-partner-certificate/",
+        "https://www.aihr.com/courses/people-analytics-certificate/",
+        "https://www.aihr.com/courses/learning-development-certification/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2026-12-28T15:35:17Z"
     }
   }
 }
