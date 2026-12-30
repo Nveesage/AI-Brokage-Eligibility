@@ -1,81 +1,86 @@
 [
   {
-    "company_name": "Top 10 Referral AI",
-    "domain": "bing.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "referral_program",
-    "fit_score": 72,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Top 10 Referral AI across 0 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "",
-    "pages_crawled": [],
-    "used_llm": false,
-    "last_checked_at": "2026-12-28T15:33:33Z"
-  },
-  {
-    "company_name": "Top 10 AI Recruiting Firms and AI Recruiters for 2026",
-    "domain": "alphaapexgroup.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Top 10 AI Recruiting Firms and AI Recruiters for 2026 across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.alphaapexgroup.com/blog/ai-recruiting-firms",
-    "pages_crawled": [
-      "https://www.alphaapexgroup.com/blog/ai-recruiting-firms",
-      "https://www.alphaapexgroup.com/rpo",
-      "https://www.alphaapexgroup.com/data-centers",
-      "https://www.alphaapexgroup.com/partnerships"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-28T15:34:08Z"
-  },
-  {
-    "company_name": "AI for Recruiting: 15 Best Platforms for 2027",
-    "domain": "monday.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for AI for Recruiting: 15 Best Platforms for 2027 across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://monday.com/blog/ai-agents/ai-for-recruiting/",
-    "pages_crawled": [
-      "https://monday.com/blog/ai-agents/ai-for-recruiting/",
-      "https://monday.com/p/partner-solution/human-resource-information-system-hris/",
-      "https://monday.com/trustcenter/privacy",
-      "https://monday.com/w/partnership"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-28T15:34:43Z"
-  },
-  {
-    "company_name": "AI Recruitment Agencies for AI and ML Talent: 22 Compared",
-    "domain": "jake-jorgovan.com",
+    "company_name": "Top ML & AI Recruitment & Staffing Firms [2026]",
+    "domain": "talentmsh.com",
     "category": "Discovered AI Data / Referral Lead",
     "queue_type": "discovered",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
     "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for AI Recruitment Agencies for AI and ML Talent: 22 Compared across 4 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Top ML & AI Recruitment & Staffing Firms [2026] across 4 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://jake-jorgovan.com/blog/artificial-intelligence-recruiters",
+    "source_url": "https://www.talentmsh.com/insights/ai-ml-staffing-recruitment-firms",
     "pages_crawled": [
-      "https://jake-jorgovan.com/blog/artificial-intelligence-recruiters",
-      "https://jake-jorgovan.com/blog/hedge-fund-recruiters",
-      "https://jake-jorgovan.com/blog/data-analytics-recruiters",
-      "https://jake-jorgovan.com/privacy"
+      "https://www.talentmsh.com/insights/ai-ml-staffing-recruitment-firms",
+      "https://www.talentmsh.com/insights/future-of-data-engineering-ai-ml",
+      "https://www.talentmsh.com/insights/project-based-rpo",
+      "https://www.talentmsh.com/terms"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-28T15:34:44Z"
+    "last_checked_at": "2026-12-30T13:39:34Z"
+  },
+  {
+    "company_name": "Where to Sell Data for AI Training: Marketplaces vs Brokers",
+    "domain": "hyperdrivedata.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "referral_program",
+    "fit_score": 72,
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for Where to Sell Data for AI Training: Marketplaces vs Brokers across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "https://hyperdrivedata.com/guides/ai-training-data-marketplace",
+    "pages_crawled": [
+      "https://hyperdrivedata.com/guides/ai-training-data-marketplace",
+      "https://hyperdrivedata.com/",
+      "https://hyperdrivedata.com/guides",
+      "https://hyperdrivedata.com/become-a-data-broker"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-30T13:40:09Z"
+  },
+  {
+    "company_name": "Machine Learning Recruiters & Machine Learning Staffing ...",
+    "domain": "redfishtech.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "unspecified_check_needed",
+    "summary": "Keyword fallback assessment for Machine Learning Recruiters & Machine Learning Staffing ... across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+    "source_url": "https://www.redfishtech.com/machine-learning-recruiting/",
+    "pages_crawled": [
+      "https://www.redfishtech.com/machine-learning-recruiting/",
+      "https://www.redfishtech.com/big-data-recruiting/",
+      "https://www.redfishtech.com/private-equity-recruiter/",
+      "https://www.redfishtech.com/venture-capital-recruiter/"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-30T13:41:19Z"
+  },
+  {
+    "company_name": "Staffing and Recruiting Agency Software",
+    "domain": "daxtra.com",
+    "category": "Discovered AI Data / Referral Lead",
+    "queue_type": "discovered",
+    "opportunity_type": "referral_program",
+    "fit_score": 72,
+    "geographic_status": "global_or_open",
+    "summary": "Keyword fallback assessment for Staffing and Recruiting Agency Software across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: global_or_open.",
+    "source_url": "https://www.daxtra.com/",
+    "pages_crawled": [
+      "https://www.daxtra.com/",
+      "https://www.daxtra.com/staffing-agency/",
+      "https://www.daxtra.com/oem-partners/",
+      "https://www.daxtra.com/partners/"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2026-12-30T13:41:54Z"
   }
 ]
