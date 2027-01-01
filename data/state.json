@@ -1189,6 +1189,109 @@
       ],
       "used_llm": false,
       "last_checked_at": "2026-12-30T13:42:29Z"
+    },
+    "toloka.ai": {
+      "company_name": "Toloka AI",
+      "domain": "toloka.ai",
+      "category": "AI Data & Evaluation Platform",
+      "queue_type": "seed",
+      "opportunity_type": "referral_program",
+      "fit_score": 72,
+      "geographic_status": "unspecified_check_needed",
+      "summary": "Keyword fallback assessment for Toloka AI across 3 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: unspecified_check_needed.",
+      "source_url": "https://toloka.ai",
+      "pages_crawled": [
+        "https://toloka.ai",
+        "https://toloka.ai/arena",
+        "https://toloka.ai/large-language-models"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2027-01-01T14:29:29Z"
+    },
+    "clickworker.com": {
+      "company_name": "Clickworker",
+      "domain": "clickworker.com",
+      "category": "AI Training Data & Microtasking",
+      "queue_type": "seed",
+      "opportunity_type": "contributor_or_data_sale",
+      "fit_score": 52,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Clickworker across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://www.clickworker.com",
+      "pages_crawled": [
+        "https://www.clickworker.com",
+        "https://www.clickworker.com",
+        "https://www.clickworker.com/ai-datasets-for-machine-learning/",
+        "https://www.clickworker.com/research/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2027-01-01T14:30:04Z"
+    },
+    "centific.com": {
+      "company_name": "Centific",
+      "domain": "centific.com",
+      "category": "Global AI Data Foundry",
+      "queue_type": "seed",
+      "opportunity_type": "contributor_or_data_sale",
+      "fit_score": 52,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Centific across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://www.centific.com",
+      "pages_crawled": [
+        "https://www.centific.com",
+        "https://www.centific.com/partners",
+        "https://www.centific.com/products/ai-data-marketplace",
+        "https://www.centific.com/products/data-canvas"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2027-01-01T14:30:25Z"
+    },
+    "welocalize.com": {
+      "company_name": "Welocalize (AI Services)",
+      "domain": "welocalize.com",
+      "category": "Multilingual AI Training & Localization",
+      "queue_type": "seed",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for Welocalize (AI Services) across 3 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://www.welocalize.com",
+      "pages_crawled": [
+        "https://www.welocalize.com",
+        "https://www.welocalize.com/e-learning-training-localization/",
+        "https://www.welocalize.com/es/e-learning-training-localization/?noredirect=es"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2027-01-01T14:30:32Z"
+    },
+    "rws.com": {
+      "company_name": "RWS (TrainAI)",
+      "domain": "rws.com",
+      "category": "Enterprise AI Data Services",
+      "queue_type": "seed",
+      "opportunity_type": "vendor_or_agency",
+      "fit_score": 68,
+      "geographic_status": "global_or_open",
+      "summary": "Keyword fallback assessment for RWS (TrainAI) across 4 crawled page(s); review linked pages to confirm details.",
+      "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+      "eligibility_notes": "Geographic signal: global_or_open.",
+      "source_url": "https://www.rws.com/artificial-intelligence/train-ai-data-services/",
+      "pages_crawled": [
+        "https://www.rws.com/artificial-intelligence/train-ai-data-services/",
+        "https://www.rws.com/partners/",
+        "https://www.rws.com/artificial-intelligence/train-ai-data-services/data-collection-services/",
+        "https://www.rws.com/artificial-intelligence/train-ai-data-services/data-annotation-and-labeling/"
+      ],
+      "used_llm": false,
+      "last_checked_at": "2027-01-01T14:31:07Z"
     }
   }
 }

@@ -1,86 +1,63 @@
 [
   {
-    "company_name": "Top ML & AI Recruitment & Staffing Firms [2026]",
-    "domain": "talentmsh.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "vendor_or_agency",
-    "fit_score": 68,
-    "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for Top ML & AI Recruitment & Staffing Firms [2026] across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://www.talentmsh.com/insights/ai-ml-staffing-recruitment-firms",
-    "pages_crawled": [
-      "https://www.talentmsh.com/insights/ai-ml-staffing-recruitment-firms",
-      "https://www.talentmsh.com/insights/future-of-data-engineering-ai-ml",
-      "https://www.talentmsh.com/insights/project-based-rpo",
-      "https://www.talentmsh.com/terms"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-30T13:39:34Z"
-  },
-  {
-    "company_name": "Where to Sell Data for AI Training: Marketplaces vs Brokers",
-    "domain": "hyperdrivedata.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
+    "company_name": "Toloka AI",
+    "domain": "toloka.ai",
+    "category": "AI Data & Evaluation Platform",
+    "queue_type": "seed",
     "opportunity_type": "referral_program",
     "fit_score": 72,
     "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Where to Sell Data for AI Training: Marketplaces vs Brokers across 4 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Toloka AI across 3 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://hyperdrivedata.com/guides/ai-training-data-marketplace",
+    "source_url": "https://toloka.ai",
     "pages_crawled": [
-      "https://hyperdrivedata.com/guides/ai-training-data-marketplace",
-      "https://hyperdrivedata.com/",
-      "https://hyperdrivedata.com/guides",
-      "https://hyperdrivedata.com/become-a-data-broker"
+      "https://toloka.ai",
+      "https://toloka.ai/arena",
+      "https://toloka.ai/large-language-models"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-30T13:40:09Z"
+    "last_checked_at": "2027-01-01T14:29:29Z"
   },
   {
-    "company_name": "Machine Learning Recruiters & Machine Learning Staffing ...",
-    "domain": "redfishtech.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
+    "company_name": "Welocalize (AI Services)",
+    "domain": "welocalize.com",
+    "category": "Multilingual AI Training & Localization",
+    "queue_type": "seed",
     "opportunity_type": "vendor_or_agency",
     "fit_score": 68,
-    "geographic_status": "unspecified_check_needed",
-    "summary": "Keyword fallback assessment for Machine Learning Recruiters & Machine Learning Staffing ... across 4 crawled page(s); review linked pages to confirm details.",
-    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
-    "eligibility_notes": "Geographic signal: unspecified_check_needed.",
-    "source_url": "https://www.redfishtech.com/machine-learning-recruiting/",
-    "pages_crawled": [
-      "https://www.redfishtech.com/machine-learning-recruiting/",
-      "https://www.redfishtech.com/big-data-recruiting/",
-      "https://www.redfishtech.com/private-equity-recruiter/",
-      "https://www.redfishtech.com/venture-capital-recruiter/"
-    ],
-    "used_llm": false,
-    "last_checked_at": "2026-12-30T13:41:19Z"
-  },
-  {
-    "company_name": "Staffing and Recruiting Agency Software",
-    "domain": "daxtra.com",
-    "category": "Discovered AI Data / Referral Lead",
-    "queue_type": "discovered",
-    "opportunity_type": "referral_program",
-    "fit_score": 72,
     "geographic_status": "global_or_open",
-    "summary": "Keyword fallback assessment for Staffing and Recruiting Agency Software across 4 crawled page(s); review linked pages to confirm details.",
+    "summary": "Keyword fallback assessment for Welocalize (AI Services) across 3 crawled page(s); review linked pages to confirm details.",
     "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
     "eligibility_notes": "Geographic signal: global_or_open.",
-    "source_url": "https://www.daxtra.com/",
+    "source_url": "https://www.welocalize.com",
     "pages_crawled": [
-      "https://www.daxtra.com/",
-      "https://www.daxtra.com/staffing-agency/",
-      "https://www.daxtra.com/oem-partners/",
-      "https://www.daxtra.com/partners/"
+      "https://www.welocalize.com",
+      "https://www.welocalize.com/e-learning-training-localization/",
+      "https://www.welocalize.com/es/e-learning-training-localization/?noredirect=es"
     ],
     "used_llm": false,
-    "last_checked_at": "2026-12-30T13:41:54Z"
+    "last_checked_at": "2027-01-01T14:30:32Z"
+  },
+  {
+    "company_name": "RWS (TrainAI)",
+    "domain": "rws.com",
+    "category": "Enterprise AI Data Services",
+    "queue_type": "seed",
+    "opportunity_type": "vendor_or_agency",
+    "fit_score": 68,
+    "geographic_status": "global_or_open",
+    "summary": "Keyword fallback assessment for RWS (TrainAI) across 4 crawled page(s); review linked pages to confirm details.",
+    "broker_angle": "Check partner/referral/contributor terms and onboarding channels for broker or data-supply fit.",
+    "eligibility_notes": "Geographic signal: global_or_open.",
+    "source_url": "https://www.rws.com/artificial-intelligence/train-ai-data-services/",
+    "pages_crawled": [
+      "https://www.rws.com/artificial-intelligence/train-ai-data-services/",
+      "https://www.rws.com/partners/",
+      "https://www.rws.com/artificial-intelligence/train-ai-data-services/data-collection-services/",
+      "https://www.rws.com/artificial-intelligence/train-ai-data-services/data-annotation-and-labeling/"
+    ],
+    "used_llm": false,
+    "last_checked_at": "2027-01-01T14:31:07Z"
   }
 ]
